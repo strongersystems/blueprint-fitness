@@ -1,0 +1,51 @@
+---
+/* /health-check/: which studio? Each studio's Health Check is its own page,
+   /health-check/<studio>/, built by the shared Health Check engine in
+   stronger-web-1 (client-sites/blueprint-funnel/health/blueprint.json and
+   export.py) and copied into public/ as static files. They load only that
+   studio's tracking snippet, so a health check lands in that studio's GHL and
+   nowhere else; this page has no form and loads none. Not in the sitemap,
+   noindex, like the next-steps pages. */
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/url';
+import { studios } from '../../data/studios';
+
+const photo: Record<string, { src: string; alt: string; pos: string }> = {
+  'south-woodford': { src: 'img/bf-j-press.jpg', alt: 'A Blueprint coach beside a member as she presses two dumbbells overhead', pos: 'center 30%' },
+  leytonstone: { src: 'img/bf-j-bikes.jpg', alt: 'A Blueprint member laughing mid-session on the bike', pos: 'center 30%' },
+  hackney: { src: 'img/bf-coach-bench.jpg', alt: 'A Blueprint coach guiding a member through a press on the bench', pos: 'center 45%' },
+};
+---
+<Base
+  title="Your free health check | Blueprint Fitness"
+  description="A few quick questions: your health score out of 100, your strength age and your three quickest wins, from Blueprint Fitness in South Woodford, Leytonstone and Hackney."
+  minimal
+  label="Free health check"
+  noindex
+  ogImage="img/bf-j-press.jpg">
+  <section class="section on-dark section-tight">
+    <div class="container">
+      <p class="dim sec-head" style="margin-bottom:1rem">Free &middot; 2 minutes</p>
+      <h1 class="h-display">How does your health score <span class="draft-u">out of 100</span>?</h1>
+      <p class="lede">Finish it and your 28 Day Experience is on us.</p>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="container">
+      <h2 class="h-2" style="margin-bottom:1.5rem">Which studio is closest to you?</h2>
+      <div class="grid-3">
+        {studios.map((s) => (
+          <article class="card">
+            <div class="plan-frame" style="aspect-ratio:4/3;margin-bottom:1.1rem">
+              <img src={url(photo[s.slug].src)} alt={photo[s.slug].alt} loading="lazy" style={`object-position:${photo[s.slug].pos}`} />
+            </div>
+            <h3 class="h-3">{s.name}</h3>
+            <p class="studio-addr">{s.addressLines.join(', ')}, {s.postcode}</p>
+            <p class="card-cta"><a class="btn btn-primary" href={url(`health-check/${s.slug}/`)}>Start my health check</a></p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

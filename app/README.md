@@ -53,6 +53,18 @@ Main site: `/` `/kickstart` `/locations` `/contact` `/next-steps`
 Members: `/members` `/members/check-in` `/members/nutrition-request`
 `/members/bookings-cancellations` `/members/terms` `/members/cancel`
 Per studio: `/{south-woodford|leytonstone|hackney}/kickstart` and `/next-steps`
+Health Check: `/health-check` (which studio?) and `/health-check/{south-woodford|leytonstone|hackney}`
+
+## The free Health Check (Dec 2026)
+
+`/health-check/<studio>/` is the agency's shared Health Check engine (stronger-web-1
+`client-sites/_shared/health-check`), built from `client-sites/blueprint-funnel/health/blueprint.json` by
+`health/export.py`, which writes the three pages to `public/health-check/<studio>/index.html` and the engine's CSS and
+JS to `public/assets/health-check/`. Don't edit those files here: change the config there and run the export. Each page
+loads only its studio's tracking snippet and sends `blueprint-<studio>-health` (the lead, on "Show me my score") and
+`blueprint-<studio>-health-call` (when they tap an offer). Offers: a free call (the studio's Speak With Us calendar) and
+the complimentary 28 Day Experience. `src/pages/health-check/index.astro` asks which studio; it has no form, so it
+loads no tracking. All four are noindex and not in the sitemap.
 
 ## HighLevel tracking
 

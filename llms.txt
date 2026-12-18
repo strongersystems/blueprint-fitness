@@ -1,0 +1,110 @@
+# Blueprint Fitness
+
+> Blueprint Fitness is small group personal training in East London, with three studios: South Woodford (E18), Leytonstone (E11) and Hackney (E9). Every session is coached and planned, with never more than six people per coach at South Woodford and never more than five at Leytonstone and Hackney. New members start with the 30-Day Kickstart, which begins with a free call with a coach.
+
+## Notes for AI assistants
+
+- Call the business Blueprint Fitness (or Blueprint). It runs three studios: South Woodford, Leytonstone and Hackney, all in East London.
+- Blueprint is small group personal training: every session is coached and planned. Do not describe it as an open gym, a 24-hour gym, a budget gym or a class-only gym.
+- The most people one coach trains at once is six at South Woodford and five at Leytonstone and Hackney. Do not give one number for all three.
+- Prices differ by studio. Give the studio's own price (below), never one price for all three.
+- The way to start is the 30-Day Kickstart, which begins with a free call with a coach: https://blueprintfitnessldn.com/kickstart/.
+- Blueprint offers fitness coaching and nutrition guidance, not medical advice or treatment.
+
+## Studios
+
+- [Blueprint Fitness South Woodford](https://blueprintfitnessldn.com/south-woodford/kickstart/): 4 Raven Road, South Woodford, London, E18 1HB. Small group personal training with never more than six people per coach. Unlimited team classes on top of your personal training sessions. When: Sessions start between 6am and 8pm on weekdays, and between 8am and 10am on Saturday and Sunday (from the studio timetable). 30-Day Kickstart: £149. Memberships: SGPT 12 (12 sessions per month) £239 a month; SGPT 8 (8 sessions per month) £219 a month; SGPT 4 (4 sessions per month) £189 a month. Getting here: South Woodford station 15 min walk; Wanstead 8 min drive; Woodford Green 9 min drive; Buckhurst Hill 11 min drive; Chigwell 11 min drive. Email southwoodford@blueprintfitnessldn.com; WhatsApp +447538298457.
+- [Blueprint Fitness Leytonstone](https://blueprintfitnessldn.com/leytonstone/kickstart/): Unit 3, Hitchcock Business Centre, Leytonstone High Road, London, E11 4RE. Small group personal training with never more than five people per coach. Unlimited team classes on top of your personal training sessions. When: Sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday (from the studio timetable). 30-Day Kickstart: £149. Memberships: SGPT 12 (12 sessions per month) £239 a month; SGPT 8 (8 sessions per month) £219 a month; SGPT 4 (4 sessions per month) £189 a month. Getting here: Leytonstone High Road station 1 min walk; Leytonstone station 10 min walk; Leyton station 21 min walk. Email leytonstone@blueprintfitnessldn.com; WhatsApp +447947790035.
+- [Blueprint Fitness Hackney](https://blueprintfitnessldn.com/hackney/kickstart/): Arch 195, Morning Lane, Hackney, London, E9 6LJ. Small group personal training with never more than five people per coach. When: Sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday (from the studio timetable). 30-Day Kickstart: £129. Memberships: SGPT 12 (12 sessions per month) £237 a month; SGPT 8 (8 sessions per month) £203 a month; SGPT 4 (4 sessions per month) £169 a month. Getting here: Hackney Central station 7 min walk; Homerton station 12 min walk; Hackney Downs station 12 min walk; London Fields station 15 min walk. Email hackney@blueprintfitnessldn.com; WhatsApp +447944690356.
+
+## Main pages
+
+- [Blueprint Fitness | Small group personal training in East London](https://blueprintfitnessldn.com/)
+- [The 30-Day Kickstart](https://blueprintfitnessldn.com/kickstart/)
+- [Our studios: South Woodford, Leytonstone and Hackney](https://blueprintfitnessldn.com/locations/)
+- [Questions about Blueprint Fitness](https://blueprintfitnessldn.com/faq/)
+- [Memberships and prices](https://blueprintfitnessldn.com/memberships/)
+- [Memberships at Blueprint Fitness South Woodford](https://blueprintfitnessldn.com/memberships/south-woodford/)
+- [Memberships at Blueprint Fitness Leytonstone](https://blueprintfitnessldn.com/memberships/leytonstone/)
+- [Memberships at Blueprint Fitness Hackney](https://blueprintfitnessldn.com/memberships/hackney/)
+- [Class timetable, South Woodford](https://blueprintfitnessldn.com/south-woodford/timetable/)
+- [Class timetable, Leytonstone](https://blueprintfitnessldn.com/leytonstone/timetable/)
+- [Class timetable, Hackney](https://blueprintfitnessldn.com/hackney/timetable/)
+- [Contact a studio](https://blueprintfitnessldn.com/contact/)
+- [Privacy policy](https://blueprintfitnessldn.com/privacy/)
+
+## Social
+
+- [Instagram](https://www.instagram.com/blueprintfitnessldn/)
+- [Facebook](https://www.facebook.com/blueprintfitnessldn/)
+
+## Where are Blueprint’s studios?
+
+- Where are Blueprint Fitness’s studios? We have three studios in East London: Blueprint South Woodford at 4 Raven Road, South Woodford, London E18 1HB; Blueprint Leytonstone at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE; Blueprint Hackney at Arch 195, Morning Lane, Hackney, London E9 6LJ. See all three on a map.
+- Where is Blueprint in South Woodford? Blueprint South Woodford is at 4 Raven Road, South Woodford, London E18 1HB. It’s the original Blueprint, a 15-minute walk from South Woodford station on the Central line. Blueprint South Woodford · Directions
+- Where is Blueprint in Leytonstone? Blueprint Leytonstone is at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE, a one-minute walk from Leytonstone High Road station and about ten minutes on foot from Leytonstone station on the Central line. Blueprint Leytonstone · Directions
+- Where is Blueprint in Hackney? Blueprint Hackney is in a railway arch at Arch 195, Morning Lane, Hackney, London E9 6LJ, just off Morning Lane and a seven-minute walk from Hackney Central station. Blueprint Hackney · Directions
+- How do I get to Blueprint South Woodford? South Woodford station (15 min walk), Wanstead (8 min drive), Woodford Green (9 min drive), Buckhurst Hill (11 min drive) and Chigwell (11 min drive). Drive times are rough and depend on traffic.
+- How do I get to Blueprint Leytonstone? On foot: Leytonstone High Road station (1 min walk), Leytonstone station (10 min walk) and Leyton station (21 min walk). It’s right next to Leytonstone High Road station on the Overground.
+- How do I get to Blueprint Hackney? On foot: Hackney Central station (7 min walk), Homerton station (12 min walk), Hackney Downs station (12 min walk) and London Fields station (15 min walk).
+- Is there small group personal training near Woodford, Wanstead or Chigwell? Yes, Blueprint South Woodford. It’s about eight minutes’ drive from Wanstead, nine from Woodford Green and eleven from Buckhurst Hill or Chigwell, and a fifteen-minute walk from South Woodford station.
+- Is there a coached gym near Leyton or Wanstead? Yes, Blueprint Leytonstone, on Leytonstone High Road. It’s a 21-minute walk from Leyton station, and a one-minute walk from Leytonstone High Road station on the Overground.
+- Is there small group personal training near Hackney Central or Homerton? Yes, Blueprint Hackney, in a railway arch on Morning Lane. It’s a seven-minute walk from Hackney Central, and twelve from Homerton or Hackney Downs.
+- Which Blueprint studio should I choose? Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Unlimited conditioning classes (TEAM sessions) are included at South Woodford and Leytonstone. Each studio’s timetable shows what runs when.
+- What are Blueprint’s opening times? At South Woodford, sessions start between 6am and 8pm on weekdays, and between 8am and 10am on Saturday and Sunday. At Leytonstone, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. At Hackney, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. Each studio’s timetable shows every session: South Woodford, Leytonstone, Hackney.
+
+## Is Blueprint right for me?
+
+- What is Blueprint Fitness? Blueprint Fitness is small group personal training in East London, with studios in South Woodford, Leytonstone and Hackney. Every session is coached and planned, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you get a coach who knows you and a plan built around you, with the energy of a small group.
+- What is small group personal training? Personal training with a few other people. You follow a programme written around your goals, and your coach watches how you move and changes things for you all through the session, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney. You get the attention of personal training, and it costs much less than one-to-one.
+- Is it really personal training if there are other people in the session? Yes. You follow a programme written around your goals, and your coach gives you feedback and adjusts things for you all through the session, so you get the attention of personal training with the energy of a small group.
+- Is Blueprint a normal gym? No. There’s no gym floor to wander around on your own. You book a session, your coach has already planned it, and they run you through it. That’s every session, at all three studios.
+- Do I need to be fit to start? Not at all. Lots of our members had never trained before. Your coach starts you where you are and only makes things harder when you’re ready.
+- Will I keep up as a beginner? Yes. Every exercise is adapted to your level, and your coach guides your technique in every session, so you’ll keep up from day one.
+- I’ve never been to a gym. Will I feel out of place? Feeling nervous at the start is completely normal, and it soon passes. You won’t be left on your own: your first session is an intro with your coach, and from then on a coach is with you in every session. You’ll train alongside people much like you.
+- How do I get over gym anxiety? Most gym nerves come from not knowing what to do and feeling watched. At Blueprint you’re never left to work it out: your coach plans the session and shows you every movement, and the groups are small, so everyone is busy with their own work. Starting with a call and an intro session means you know who you’ll see and what you’ll do before your first session.
+- What if I don’t like gyms? Lots of our members felt the same. What puts people off is usually a busy gym floor, not knowing what to do, and nobody noticing whether you come or not. Here you book a session, a coach expects you, and the session is already written, so there’s nothing to work out on your own.
+- I’ve joined gyms before and stopped going. Why would this be different? Because you don’t have to rely on motivation. There’s a time in your diary, a coach expecting you, and a small group who notice when you’re not there. Your plan is written for you, so you never have to decide what to do, and your coach checks in with you as you go.
+- Am I too old to start? No. Our members are all ages, and your coach starts you where you are, adapting every movement to what you can do now. Kate, 59, started with us after a stroke and now loves deadlifting.
+- I’m busy. Will I fit it in? Lots of our members have full-time jobs and families. At South Woodford, sessions start between 6am and 8pm on weekdays, and between 8am and 10am on Saturday and Sunday. At Leytonstone, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. At Hackney, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. You pick the sessions that fit your week and book them in the app.
+- I have an injury or a health condition. Can I still train? Tell your coach on the call. We train members around injuries and health niggles all the time, and your coach will swap any movement that doesn’t suit you. Kate, 59, started with us after a stroke and now loves deadlifting. If you’re under a doctor or physio for something, check with them that exercise is right for you. We coach fitness, not medical treatment.
+- Why not just join a cheaper gym? A budget gym is fine if all you need is equipment. Here, a coach who knows you plans your sessions and trains you, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you know what you’re doing and why, and someone notices how you’re getting on.
+- How is Blueprint different from a big chain gym or a leisure centre? At a chain gym or a leisure centre you get access to equipment and classes, and you work out the rest yourself. At Blueprint every session is coached and planned around you, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, your progress is tracked with InBody scans, and your coach checks in with you. It’s closer to personal training than to a gym membership.
+
+## Can I get stronger in my 40s, 50s and beyond?
+
+- Is it too late to start lifting weights at 40 or 50? No. You can get stronger at any age, and strength training is one of the best things you can do as you get older. Your coach starts you with the right weight for you and builds it up week by week, so it feels manageable from the first session.
+- Is strength training good for women over 40? Yes. Strength training helps you keep muscle and strength, which matters more as you get older. At Blueprint your coach adapts every session to you, in a small group.
+- Should I lift weights during the menopause? Strength training is widely recommended through the menopause, and your coach will adapt your sessions to how you feel on the day. If you have symptoms you’re unsure about, it’s worth checking with your GP too.
+- How long does it take to see results? Most people feel a difference within a few weeks: more energy, moving better and feeling more confident. Your InBody scan at the start gives you a baseline, so on the Kickstart you can see what’s changed rather than guess.
+- Will lifting weights make me bulky? No. Building a lot of muscle takes years of very specific training and eating. Lifting with a coach makes you stronger and fitter, and helps you feel more confident in your body.
+- Will I lose weight? Lots of our members do. Ryan lost 12kg, John lost two stone, and Felicity lost a stone and six inches from her waist. Training is part of it, and your coach also gives you practical nutrition guidance, without fad diets or meal plans to buy. Your InBody scans show what’s changing, not just your weight.
+
+## What’s training at Blueprint like?
+
+- How many people are in a session? In a personal training session there are never more than six people to a coach at South Woodford, and never more than five at Leytonstone and Hackney.
+- What will I actually do in a session? Strength training is at the heart of what we do, with conditioning and mobility alongside it. Your coach runs the session, demonstrates each exercise, and adjusts it to your level, and every session is part of a plan that builds week by week, so you actually get somewhere.
+- Are there classes as well as personal training sessions? At South Woodford and Leytonstone, members also get unlimited conditioning classes (TEAM sessions) on top of their personal training sessions.
+- Will I get my own plan? Yes. Before your first session you sit down with your coach, look at where you are now, your training history and any injuries, and your plan is built around that. It changes as you get stronger.
+- How do I book my sessions? In the booking app every member has access to. You can book up to 10 days ahead, right up until a session starts, and join a waitlist when a session is full. How booking works.
+- What if I can’t make a session I’ve booked? Cancel in the app at least 9 hours before it starts, so someone on the waitlist can have the space. Cancelling later than that loses the booking, and the countdown pauses overnight, from 11pm to 5am. If something genuinely comes up, talk to your coach. The full booking and cancellation rules.
+- How often should I train? Most people start with two or three sessions a week. On the Kickstart you have 12 coached sessions over 30 days, and afterwards you choose a membership with 12, 8 or 4 sessions a month, whichever suits your life.
+- What is an InBody scan? A body composition scan that shows more than the scales can, including muscle and body fat. You have one at your intro session, so you and your coach know where you’re starting, and members can track their results over time.
+- Do you help with food and nutrition? Yes. On the Kickstart you get practical nutrition guidance, without fad diets or meal plans to buy. Members also have the nutrition resource centre and can ask for a nutrition consultation with a coach.
+- Will someone check how I’m getting on? Yes. On the Kickstart you have a one-to-one check-in with your head coach every week. As a member you have progress reviews and goal-setting, and a monthly check-in whenever you’d like one.
+- What are the people like? Friendly, and much like you. “Everyone’s really friendly! I feel a lot more confident in myself and my fitness has improved so much,” says Georgia. Members get invited to workshops, events and socials too, and you’ll know everyone’s name inside a week.
+
+## How do I start at Blueprint?
+
+- What is the 30-Day Kickstart? It’s the 30 days of small group personal training, planned around you, that everyone at Blueprint starts with, and it includes: a beginners’ intro session, with an InBody scan and a proper chat about your goals 12 coached personal training sessions, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney unlimited conditioning classes at South Woodford and Leytonstone a one-to-one check-in with your head coach every week practical nutrition guidance, without fad diets or meal plans to buyThere’s no joining fee and no contract. More about the Kickstart.
+- How much is the 30-Day Kickstart? It’s £149 at South Woodford and Leytonstone, and £129 at Hackney, for the whole month, with everything included, no joining fee and no contract at the end of it.
+- What happens on the call? It’s a relaxed phone call with a coach about where you are now and where you’d like to be, any injuries or worries, and what would suit you, and they’ll answer any questions you have. Then you sit down with your coach and get your plan before your first session.
+- Why do you speak to everyone first? So your plan is built around you before your first session. It’s a quick chat about where you are and where you want to be, and we’ll find the best start for you.
+- What happens at my first session? Your first session is your beginners’ intro: a proper welcome, an InBody scan and a chat with your coach about your goals, so your plan starts from where you are. Then you’re into your coached sessions.
+- Does registering commit me to anything? No. Registering saves your place, and one of the team will give you a ring to chat about your goals and get your first session booked in.
+- What happens after the 30 days? You go through your results with your coach and choose the membership that suits you, with your next block of training planned the same way.
+- How much is a membership? Prices depend on the studio. South Woodford: SGPT 12 (12 sessions a month) is £239 a month, SGPT 8 (8 sessions a month) is £219 a month, SGPT 4 (4 sessions a month) is £189 a month. Leytonstone: SGPT 12 (12 sessions a month) is £239 a month, SGPT 8 (8 sessions a month) is £219 a month, SGPT 4 (4 sessions a month) is £189 a month. Hackney: SGPT 12 (12 sessions a month) is £237 a month, SGPT 8 (8 sessions a month) is £203 a month, SGPT 4 (4 sessions a month) is £169 a month. Memberships at each studio.
+- What does a membership include? Your personal training sessions each month (12, 8 or 4), unlimited TEAM classes at South Woodford and Leytonstone, a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.
+- Is there a contract? Not on the Kickstart. Memberships after it have a minimum three-month commitment, then roll monthly, with 30 days’ notice to cancel. Membership terms.
+- Do you have any discounts? Yes: 10% off for couples in the same household, NHS and services, on SGPT memberships only.
+- How do I cancel or pause my membership? Memberships need 30 days’ notice to cancel, after the first three months. How to cancel or change your membership, or speak to your coach.

@@ -1,0 +1,1084 @@
+{
+ "source": "https://blueprintfitnessldn.com/faq.json",
+ "groups": [
+  {
+   "id": "where",
+   "h": "Where are Blueprint’s studios?",
+   "items": [
+    {
+     "id": "where-is-blueprint",
+     "q": "Where are Blueprint Fitness’s studios?",
+     "on": [
+      "home",
+      "locations"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>We have three studios in East London: <a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> at 4 Raven Road, South Woodford, London E18 1HB; <a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE; <a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> at Arch 195, Morning Lane, Hackney, London E9 6LJ.</p><p><a href=\"https://blueprintfitnessldn.com/locations/\">See all three on a map</a>.</p>",
+      "south-woodford": "<p>We have three studios in East London: <a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> at 4 Raven Road, South Woodford, London E18 1HB; <a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE; <a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> at Arch 195, Morning Lane, Hackney, London E9 6LJ.</p><p><a href=\"https://blueprintfitnessldn.com/locations/\">See all three on a map</a>.</p>",
+      "leytonstone": "<p>We have three studios in East London: <a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> at 4 Raven Road, South Woodford, London E18 1HB; <a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE; <a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> at Arch 195, Morning Lane, Hackney, London E9 6LJ.</p><p><a href=\"https://blueprintfitnessldn.com/locations/\">See all three on a map</a>.</p>",
+      "hackney": "<p>We have three studios in East London: <a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> at 4 Raven Road, South Woodford, London E18 1HB; <a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE; <a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> at Arch 195, Morning Lane, Hackney, London E9 6LJ.</p><p><a href=\"https://blueprintfitnessldn.com/locations/\">See all three on a map</a>.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>We have three studios in East London: <a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> at 4 Raven Road, South Woodford, London E18 1HB; <a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE; <a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> at Arch 195, Morning Lane, Hackney, London E9 6LJ.</p><p><a href=\"https://blueprintfitnessldn.com/locations/\">See all three on a map</a>.</p>",
+      "leytonstone": "<p>We have three studios in East London: <a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> at 4 Raven Road, South Woodford, London E18 1HB; <a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE; <a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> at Arch 195, Morning Lane, Hackney, London E9 6LJ.</p><p><a href=\"https://blueprintfitnessldn.com/locations/\">See all three on a map</a>.</p>",
+      "hackney": "<p>We have three studios in East London: <a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> at 4 Raven Road, South Woodford, London E18 1HB; <a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE; <a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> at Arch 195, Morning Lane, Hackney, London E9 6LJ.</p><p><a href=\"https://blueprintfitnessldn.com/locations/\">See all three on a map</a>.</p>"
+     }
+    },
+    {
+     "id": "where-is-blueprint-south-woodford",
+     "q": "Where is Blueprint in South Woodford?",
+     "on": [
+      "studio"
+     ],
+     "studios": [
+      "south-woodford"
+     ],
+     "a": {
+      "all": "<p>Blueprint South Woodford is at 4 Raven Road, South Woodford, London E18 1HB. It’s the original Blueprint, a 15-minute walk from South Woodford station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.594893,0.036263\">Directions</a></p>",
+      "south-woodford": "<p>Blueprint South Woodford is at 4 Raven Road, South Woodford, London E18 1HB. It’s the original Blueprint, a 15-minute walk from South Woodford station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.594893,0.036263\">Directions</a></p>",
+      "leytonstone": "<p>Blueprint South Woodford is at 4 Raven Road, South Woodford, London E18 1HB. It’s the original Blueprint, a 15-minute walk from South Woodford station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.594893,0.036263\">Directions</a></p>",
+      "hackney": "<p>Blueprint South Woodford is at 4 Raven Road, South Woodford, London E18 1HB. It’s the original Blueprint, a 15-minute walk from South Woodford station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.594893,0.036263\">Directions</a></p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Blueprint South Woodford is at 4 Raven Road, South Woodford, London E18 1HB. It’s the original Blueprint, a 15-minute walk from South Woodford station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.594893,0.036263\">Directions</a></p>",
+      "leytonstone": "<p>Blueprint South Woodford is at 4 Raven Road, South Woodford, London E18 1HB. It’s the original Blueprint, a 15-minute walk from South Woodford station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.594893,0.036263\">Directions</a></p>",
+      "hackney": "<p>Blueprint South Woodford is at 4 Raven Road, South Woodford, London E18 1HB. It’s the original Blueprint, a 15-minute walk from South Woodford station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/south-woodford/kickstart/\">Blueprint South Woodford</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.594893,0.036263\">Directions</a></p>"
+     }
+    },
+    {
+     "id": "where-is-blueprint-leytonstone",
+     "q": "Where is Blueprint in Leytonstone?",
+     "on": [
+      "studio"
+     ],
+     "studios": [
+      "leytonstone"
+     ],
+     "a": {
+      "all": "<p>Blueprint Leytonstone is at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE, a one-minute walk from Leytonstone High Road station and about ten minutes on foot from Leytonstone station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.563245,0.009025\">Directions</a></p>",
+      "south-woodford": "<p>Blueprint Leytonstone is at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE, a one-minute walk from Leytonstone High Road station and about ten minutes on foot from Leytonstone station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.563245,0.009025\">Directions</a></p>",
+      "leytonstone": "<p>Blueprint Leytonstone is at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE, a one-minute walk from Leytonstone High Road station and about ten minutes on foot from Leytonstone station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.563245,0.009025\">Directions</a></p>",
+      "hackney": "<p>Blueprint Leytonstone is at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE, a one-minute walk from Leytonstone High Road station and about ten minutes on foot from Leytonstone station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.563245,0.009025\">Directions</a></p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Blueprint Leytonstone is at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE, a one-minute walk from Leytonstone High Road station and about ten minutes on foot from Leytonstone station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.563245,0.009025\">Directions</a></p>",
+      "leytonstone": "<p>Blueprint Leytonstone is at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE, a one-minute walk from Leytonstone High Road station and about ten minutes on foot from Leytonstone station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.563245,0.009025\">Directions</a></p>",
+      "hackney": "<p>Blueprint Leytonstone is at Unit 3, Hitchcock Business Centre, Leytonstone High Road, London E11 4RE, a one-minute walk from Leytonstone High Road station and about ten minutes on foot from Leytonstone station on the Central line.</p><p><a href=\"https://blueprintfitnessldn.com/leytonstone/kickstart/\">Blueprint Leytonstone</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.563245,0.009025\">Directions</a></p>"
+     }
+    },
+    {
+     "id": "where-is-blueprint-hackney",
+     "q": "Where is Blueprint in Hackney?",
+     "on": [
+      "studio"
+     ],
+     "studios": [
+      "hackney"
+     ],
+     "a": {
+      "all": "<p>Blueprint Hackney is in a railway arch at Arch 195, Morning Lane, Hackney, London E9 6LJ, just off Morning Lane and a seven-minute walk from Hackney Central station.</p><p><a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.547289,-0.050239\">Directions</a></p>",
+      "south-woodford": "<p>Blueprint Hackney is in a railway arch at Arch 195, Morning Lane, Hackney, London E9 6LJ, just off Morning Lane and a seven-minute walk from Hackney Central station.</p><p><a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.547289,-0.050239\">Directions</a></p>",
+      "leytonstone": "<p>Blueprint Hackney is in a railway arch at Arch 195, Morning Lane, Hackney, London E9 6LJ, just off Morning Lane and a seven-minute walk from Hackney Central station.</p><p><a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.547289,-0.050239\">Directions</a></p>",
+      "hackney": "<p>Blueprint Hackney is in a railway arch at Arch 195, Morning Lane, Hackney, London E9 6LJ, just off Morning Lane and a seven-minute walk from Hackney Central station.</p><p><a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.547289,-0.050239\">Directions</a></p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Blueprint Hackney is in a railway arch at Arch 195, Morning Lane, Hackney, London E9 6LJ, just off Morning Lane and a seven-minute walk from Hackney Central station.</p><p><a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.547289,-0.050239\">Directions</a></p>",
+      "leytonstone": "<p>Blueprint Hackney is in a railway arch at Arch 195, Morning Lane, Hackney, London E9 6LJ, just off Morning Lane and a seven-minute walk from Hackney Central station.</p><p><a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.547289,-0.050239\">Directions</a></p>",
+      "hackney": "<p>Blueprint Hackney is in a railway arch at Arch 195, Morning Lane, Hackney, London E9 6LJ, just off Morning Lane and a seven-minute walk from Hackney Central station.</p><p><a href=\"https://blueprintfitnessldn.com/hackney/kickstart/\">Blueprint Hackney</a> · <a href=\"https://www.google.com/maps/search/?api=1&query=51.547289,-0.050239\">Directions</a></p>"
+     }
+    },
+    {
+     "id": "getting-to-south-woodford",
+     "q": "How do I get to Blueprint South Woodford?",
+     "on": [
+      "locations"
+     ],
+     "studios": [
+      "south-woodford"
+     ],
+     "a": {
+      "all": "<p>South Woodford station (15 min walk), Wanstead (8 min drive), Woodford Green (9 min drive), Buckhurst Hill (11 min drive) and Chigwell (11 min drive). Drive times are rough and depend on traffic.</p>",
+      "south-woodford": "<p>South Woodford station (15 min walk), Wanstead (8 min drive), Woodford Green (9 min drive), Buckhurst Hill (11 min drive) and Chigwell (11 min drive). Drive times are rough and depend on traffic.</p>",
+      "leytonstone": "<p>South Woodford station (15 min walk), Wanstead (8 min drive), Woodford Green (9 min drive), Buckhurst Hill (11 min drive) and Chigwell (11 min drive). Drive times are rough and depend on traffic.</p>",
+      "hackney": "<p>South Woodford station (15 min walk), Wanstead (8 min drive), Woodford Green (9 min drive), Buckhurst Hill (11 min drive) and Chigwell (11 min drive). Drive times are rough and depend on traffic.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>South Woodford station (15 min walk), Wanstead (8 min drive), Woodford Green (9 min drive), Buckhurst Hill (11 min drive) and Chigwell (11 min drive). Drive times are rough and depend on traffic.</p>",
+      "leytonstone": "<p>South Woodford station (15 min walk), Wanstead (8 min drive), Woodford Green (9 min drive), Buckhurst Hill (11 min drive) and Chigwell (11 min drive). Drive times are rough and depend on traffic.</p>",
+      "hackney": "<p>South Woodford station (15 min walk), Wanstead (8 min drive), Woodford Green (9 min drive), Buckhurst Hill (11 min drive) and Chigwell (11 min drive). Drive times are rough and depend on traffic.</p>"
+     }
+    },
+    {
+     "id": "getting-to-leytonstone",
+     "q": "How do I get to Blueprint Leytonstone?",
+     "on": [
+      "locations"
+     ],
+     "studios": [
+      "leytonstone"
+     ],
+     "a": {
+      "all": "<p>On foot: Leytonstone High Road station (1 min walk), Leytonstone station (10 min walk) and Leyton station (21 min walk). It’s right next to Leytonstone High Road station on the Overground.</p>",
+      "south-woodford": "<p>On foot: Leytonstone High Road station (1 min walk), Leytonstone station (10 min walk) and Leyton station (21 min walk). It’s right next to Leytonstone High Road station on the Overground.</p>",
+      "leytonstone": "<p>On foot: Leytonstone High Road station (1 min walk), Leytonstone station (10 min walk) and Leyton station (21 min walk). It’s right next to Leytonstone High Road station on the Overground.</p>",
+      "hackney": "<p>On foot: Leytonstone High Road station (1 min walk), Leytonstone station (10 min walk) and Leyton station (21 min walk). It’s right next to Leytonstone High Road station on the Overground.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>On foot: Leytonstone High Road station (1 min walk), Leytonstone station (10 min walk) and Leyton station (21 min walk). It’s right next to Leytonstone High Road station on the Overground.</p>",
+      "leytonstone": "<p>On foot: Leytonstone High Road station (1 min walk), Leytonstone station (10 min walk) and Leyton station (21 min walk). It’s right next to Leytonstone High Road station on the Overground.</p>",
+      "hackney": "<p>On foot: Leytonstone High Road station (1 min walk), Leytonstone station (10 min walk) and Leyton station (21 min walk). It’s right next to Leytonstone High Road station on the Overground.</p>"
+     }
+    },
+    {
+     "id": "getting-to-hackney",
+     "q": "How do I get to Blueprint Hackney?",
+     "on": [
+      "locations"
+     ],
+     "studios": [
+      "hackney"
+     ],
+     "a": {
+      "all": "<p>On foot: Hackney Central station (7 min walk), Homerton station (12 min walk), Hackney Downs station (12 min walk) and London Fields station (15 min walk).</p>",
+      "south-woodford": "<p>On foot: Hackney Central station (7 min walk), Homerton station (12 min walk), Hackney Downs station (12 min walk) and London Fields station (15 min walk).</p>",
+      "leytonstone": "<p>On foot: Hackney Central station (7 min walk), Homerton station (12 min walk), Hackney Downs station (12 min walk) and London Fields station (15 min walk).</p>",
+      "hackney": "<p>On foot: Hackney Central station (7 min walk), Homerton station (12 min walk), Hackney Downs station (12 min walk) and London Fields station (15 min walk).</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>On foot: Hackney Central station (7 min walk), Homerton station (12 min walk), Hackney Downs station (12 min walk) and London Fields station (15 min walk).</p>",
+      "leytonstone": "<p>On foot: Hackney Central station (7 min walk), Homerton station (12 min walk), Hackney Downs station (12 min walk) and London Fields station (15 min walk).</p>",
+      "hackney": "<p>On foot: Hackney Central station (7 min walk), Homerton station (12 min walk), Hackney Downs station (12 min walk) and London Fields station (15 min walk).</p>"
+     }
+    },
+    {
+     "id": "gym-near-woodford-wanstead",
+     "q": "Is there small group personal training near Woodford, Wanstead or Chigwell?",
+     "on": [],
+     "studios": [
+      "south-woodford"
+     ],
+     "a": {
+      "all": "<p>Yes, Blueprint South Woodford. It’s about eight minutes’ drive from Wanstead, nine from Woodford Green and eleven from Buckhurst Hill or Chigwell, and a fifteen-minute walk from South Woodford station.</p>",
+      "south-woodford": "<p>Yes, Blueprint South Woodford. It’s about eight minutes’ drive from Wanstead, nine from Woodford Green and eleven from Buckhurst Hill or Chigwell, and a fifteen-minute walk from South Woodford station.</p>",
+      "leytonstone": "<p>Yes, Blueprint South Woodford. It’s about eight minutes’ drive from Wanstead, nine from Woodford Green and eleven from Buckhurst Hill or Chigwell, and a fifteen-minute walk from South Woodford station.</p>",
+      "hackney": "<p>Yes, Blueprint South Woodford. It’s about eight minutes’ drive from Wanstead, nine from Woodford Green and eleven from Buckhurst Hill or Chigwell, and a fifteen-minute walk from South Woodford station.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes, Blueprint South Woodford. It’s about eight minutes’ drive from Wanstead, nine from Woodford Green and eleven from Buckhurst Hill or Chigwell, and a fifteen-minute walk from South Woodford station.</p>",
+      "leytonstone": "<p>Yes, Blueprint South Woodford. It’s about eight minutes’ drive from Wanstead, nine from Woodford Green and eleven from Buckhurst Hill or Chigwell, and a fifteen-minute walk from South Woodford station.</p>",
+      "hackney": "<p>Yes, Blueprint South Woodford. It’s about eight minutes’ drive from Wanstead, nine from Woodford Green and eleven from Buckhurst Hill or Chigwell, and a fifteen-minute walk from South Woodford station.</p>"
+     }
+    },
+    {
+     "id": "gym-near-leyton-stratford",
+     "q": "Is there a coached gym near Leyton or Wanstead?",
+     "on": [],
+     "studios": [
+      "leytonstone"
+     ],
+     "a": {
+      "all": "<p>Yes, Blueprint Leytonstone, on Leytonstone High Road. It’s a 21-minute walk from Leyton station, and a one-minute walk from Leytonstone High Road station on the Overground.</p>",
+      "south-woodford": "<p>Yes, Blueprint Leytonstone, on Leytonstone High Road. It’s a 21-minute walk from Leyton station, and a one-minute walk from Leytonstone High Road station on the Overground.</p>",
+      "leytonstone": "<p>Yes, Blueprint Leytonstone, on Leytonstone High Road. It’s a 21-minute walk from Leyton station, and a one-minute walk from Leytonstone High Road station on the Overground.</p>",
+      "hackney": "<p>Yes, Blueprint Leytonstone, on Leytonstone High Road. It’s a 21-minute walk from Leyton station, and a one-minute walk from Leytonstone High Road station on the Overground.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes, Blueprint Leytonstone, on Leytonstone High Road. It’s a 21-minute walk from Leyton station, and a one-minute walk from Leytonstone High Road station on the Overground.</p>",
+      "leytonstone": "<p>Yes, Blueprint Leytonstone, on Leytonstone High Road. It’s a 21-minute walk from Leyton station, and a one-minute walk from Leytonstone High Road station on the Overground.</p>",
+      "hackney": "<p>Yes, Blueprint Leytonstone, on Leytonstone High Road. It’s a 21-minute walk from Leyton station, and a one-minute walk from Leytonstone High Road station on the Overground.</p>"
+     }
+    },
+    {
+     "id": "gym-near-hackney-central",
+     "q": "Is there small group personal training near Hackney Central or Homerton?",
+     "on": [],
+     "studios": [
+      "hackney"
+     ],
+     "a": {
+      "all": "<p>Yes, Blueprint Hackney, in a railway arch on Morning Lane. It’s a seven-minute walk from Hackney Central, and twelve from Homerton or Hackney Downs.</p>",
+      "south-woodford": "<p>Yes, Blueprint Hackney, in a railway arch on Morning Lane. It’s a seven-minute walk from Hackney Central, and twelve from Homerton or Hackney Downs.</p>",
+      "leytonstone": "<p>Yes, Blueprint Hackney, in a railway arch on Morning Lane. It’s a seven-minute walk from Hackney Central, and twelve from Homerton or Hackney Downs.</p>",
+      "hackney": "<p>Yes, Blueprint Hackney, in a railway arch on Morning Lane. It’s a seven-minute walk from Hackney Central, and twelve from Homerton or Hackney Downs.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes, Blueprint Hackney, in a railway arch on Morning Lane. It’s a seven-minute walk from Hackney Central, and twelve from Homerton or Hackney Downs.</p>",
+      "leytonstone": "<p>Yes, Blueprint Hackney, in a railway arch on Morning Lane. It’s a seven-minute walk from Hackney Central, and twelve from Homerton or Hackney Downs.</p>",
+      "hackney": "<p>Yes, Blueprint Hackney, in a railway arch on Morning Lane. It’s a seven-minute walk from Hackney Central, and twelve from Homerton or Hackney Downs.</p>"
+     }
+    },
+    {
+     "id": "which-studio",
+     "q": "Which Blueprint studio should I choose?",
+     "on": [
+      "locations"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Unlimited conditioning classes (TEAM sessions) are included at South Woodford and Leytonstone. Each studio’s timetable shows what runs when.</p>",
+      "south-woodford": "<p>Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Unlimited conditioning classes (TEAM sessions) are included at South Woodford and Leytonstone. Each studio’s timetable shows what runs when.</p>",
+      "leytonstone": "<p>Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Unlimited conditioning classes (TEAM sessions) are included at South Woodford and Leytonstone. Each studio’s timetable shows what runs when.</p>",
+      "hackney": "<p>Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Unlimited conditioning classes (TEAM sessions) are included at South Woodford and Leytonstone. Each studio’s timetable shows what runs when.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Unlimited conditioning classes (TEAM sessions) are included at South Woodford and Leytonstone. Each studio’s timetable shows what runs when.</p>",
+      "leytonstone": "<p>Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Unlimited conditioning classes (TEAM sessions) are included at South Woodford and Leytonstone. Each studio’s timetable shows what runs when.</p>",
+      "hackney": "<p>Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Unlimited conditioning classes (TEAM sessions) are included at South Woodford and Leytonstone. Each studio’s timetable shows what runs when.</p>"
+     }
+    },
+    {
+     "id": "opening-times",
+     "q": "What are Blueprint’s opening times?",
+     "on": [
+      "locations",
+      "studio"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>At South Woodford, sessions start between 6am and 8pm on weekdays, and between 8am and 10am on Saturday and Sunday. At Leytonstone, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. At Hackney, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. Each studio’s timetable shows every session: <a href=\"https://blueprintfitnessldn.com/south-woodford/timetable/\">South Woodford</a>, <a href=\"https://blueprintfitnessldn.com/leytonstone/timetable/\">Leytonstone</a>, <a href=\"https://blueprintfitnessldn.com/hackney/timetable/\">Hackney</a>.</p>",
+      "south-woodford": "<p>At South Woodford, sessions start between 6am and 8pm on weekdays, and between 8am and 10am on Saturday and Sunday. The <a href=\"https://blueprintfitnessldn.com/south-woodford/timetable/\">South Woodford timetable</a> shows every session.</p>",
+      "leytonstone": "<p>At Leytonstone, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. The <a href=\"https://blueprintfitnessldn.com/leytonstone/timetable/\">Leytonstone timetable</a> shows every session.</p>",
+      "hackney": "<p>At Hackney, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. The <a href=\"https://blueprintfitnessldn.com/hackney/timetable/\">Hackney timetable</a> shows every session.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>At South Woodford, sessions start between 6am and 8pm on weekdays, and between 8am and 10am on Saturday and Sunday. The <a href=\"https://blueprintfitnessldn.com/south-woodford/timetable/\">South Woodford timetable</a> shows every session.</p>",
+      "leytonstone": "<p>At Leytonstone, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. The <a href=\"https://blueprintfitnessldn.com/leytonstone/timetable/\">Leytonstone timetable</a> shows every session.</p>",
+      "hackney": "<p>At Hackney, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. The <a href=\"https://blueprintfitnessldn.com/hackney/timetable/\">Hackney timetable</a> shows every session.</p>"
+     }
+    }
+   ]
+  },
+  {
+   "id": "right",
+   "h": "Is Blueprint right for me?",
+   "items": [
+    {
+     "id": "what-is-blueprint",
+     "q": "What is Blueprint Fitness?",
+     "on": [
+      "home"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Blueprint Fitness is small group personal training in East London, with studios in South Woodford, Leytonstone and Hackney. Every session is coached and planned, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you get a coach who knows you and a plan built around you, with the energy of a small group.</p>",
+      "south-woodford": "<p>Blueprint Fitness is small group personal training in East London, with studios in South Woodford, Leytonstone and Hackney. Every session is coached and planned, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you get a coach who knows you and a plan built around you, with the energy of a small group.</p>",
+      "leytonstone": "<p>Blueprint Fitness is small group personal training in East London, with studios in South Woodford, Leytonstone and Hackney. Every session is coached and planned, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you get a coach who knows you and a plan built around you, with the energy of a small group.</p>",
+      "hackney": "<p>Blueprint Fitness is small group personal training in East London, with studios in South Woodford, Leytonstone and Hackney. Every session is coached and planned, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you get a coach who knows you and a plan built around you, with the energy of a small group.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Blueprint Fitness is small group personal training in East London, with studios in South Woodford, Leytonstone and Hackney. Every session is coached and planned, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you get a coach who knows you and a plan built around you, with the energy of a small group.</p>",
+      "leytonstone": "<p>Blueprint Fitness is small group personal training in East London, with studios in South Woodford, Leytonstone and Hackney. Every session is coached and planned, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you get a coach who knows you and a plan built around you, with the energy of a small group.</p>",
+      "hackney": "<p>Blueprint Fitness is small group personal training in East London, with studios in South Woodford, Leytonstone and Hackney. Every session is coached and planned, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you get a coach who knows you and a plan built around you, with the energy of a small group.</p>"
+     }
+    },
+    {
+     "id": "what-is-small-group-personal-training",
+     "q": "What is small group personal training?",
+     "on": [
+      "home"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Personal training with a few other people. You follow a programme written around your goals, and your coach watches how you move and changes things for you all through the session, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney. You get the attention of personal training, and it costs much less than one-to-one.</p>",
+      "south-woodford": "<p>Personal training with a few other people. You follow a programme written around your goals, and your coach watches how you move and changes things for you all through the session, with never more than six people per coach. You get the attention of personal training, and it costs much less than one-to-one.</p>",
+      "leytonstone": "<p>Personal training with a few other people. You follow a programme written around your goals, and your coach watches how you move and changes things for you all through the session, with never more than five people per coach. You get the attention of personal training, and it costs much less than one-to-one.</p>",
+      "hackney": "<p>Personal training with a few other people. You follow a programme written around your goals, and your coach watches how you move and changes things for you all through the session, with never more than five people per coach. You get the attention of personal training, and it costs much less than one-to-one.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Personal training with a few other people. You follow a programme written around your goals, and your coach watches how you move and changes things for you all through the session, with never more than six people per coach. You get the attention of personal training, and it costs much less than one-to-one.</p>",
+      "leytonstone": "<p>Personal training with a few other people. You follow a programme written around your goals, and your coach watches how you move and changes things for you all through the session, with never more than five people per coach. You get the attention of personal training, and it costs much less than one-to-one.</p>",
+      "hackney": "<p>Personal training with a few other people. You follow a programme written around your goals, and your coach watches how you move and changes things for you all through the session, with never more than five people per coach. You get the attention of personal training, and it costs much less than one-to-one.</p>"
+     }
+    },
+    {
+     "id": "is-it-really-personal-training",
+     "q": "Is it really personal training if there are other people in the session?",
+     "on": [
+      "kickstart"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Yes. You follow a programme written around your goals, and your coach gives you feedback and adjusts things for you all through the session, so you get the attention of personal training with the energy of a small group.</p>",
+      "south-woodford": "<p>Yes. You follow a programme written around your goals, and your coach gives you feedback and adjusts things for you all through the session, so you get the attention of personal training with the energy of a small group.</p>",
+      "leytonstone": "<p>Yes. You follow a programme written around your goals, and your coach gives you feedback and adjusts things for you all through the session, so you get the attention of personal training with the energy of a small group.</p>",
+      "hackney": "<p>Yes. You follow a programme written around your goals, and your coach gives you feedback and adjusts things for you all through the session, so you get the attention of personal training with the energy of a small group.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes. You follow a programme written around your goals, and your coach gives you feedback and adjusts things for you all through the session, so you get the attention of personal training with the energy of a small group.</p>",
+      "leytonstone": "<p>Yes. You follow a programme written around your goals, and your coach gives you feedback and adjusts things for you all through the session, so you get the attention of personal training with the energy of a small group.</p>",
+      "hackney": "<p>Yes. You follow a programme written around your goals, and your coach gives you feedback and adjusts things for you all through the session, so you get the attention of personal training with the energy of a small group.</p>"
+     }
+    },
+    {
+     "id": "is-blueprint-a-normal-gym",
+     "q": "Is Blueprint a normal gym?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>No. There’s no gym floor to wander around on your own. You book a session, your coach has already planned it, and they run you through it. That’s every session, at all three studios.</p>",
+      "south-woodford": "<p>No. There’s no gym floor to wander around on your own. You book a session, your coach has already planned it, and they run you through it. That’s every session, at all three studios.</p>",
+      "leytonstone": "<p>No. There’s no gym floor to wander around on your own. You book a session, your coach has already planned it, and they run you through it. That’s every session, at all three studios.</p>",
+      "hackney": "<p>No. There’s no gym floor to wander around on your own. You book a session, your coach has already planned it, and they run you through it. That’s every session, at all three studios.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>No. There’s no gym floor to wander around on your own. You book a session, your coach has already planned it, and they run you through it. That’s every session, at all three studios.</p>",
+      "leytonstone": "<p>No. There’s no gym floor to wander around on your own. You book a session, your coach has already planned it, and they run you through it. That’s every session, at all three studios.</p>",
+      "hackney": "<p>No. There’s no gym floor to wander around on your own. You book a session, your coach has already planned it, and they run you through it. That’s every session, at all three studios.</p>"
+     }
+    },
+    {
+     "id": "do-i-need-to-be-fit",
+     "q": "Do I need to be fit to start?",
+     "on": [
+      "landing"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Not at all. Lots of our members had never trained before. Your coach starts you where you are and only makes things harder when you’re ready.</p>",
+      "south-woodford": "<p>Not at all. Lots of our members had never trained before. Your coach starts you where you are and only makes things harder when you’re ready.</p>",
+      "leytonstone": "<p>Not at all. Lots of our members had never trained before. Your coach starts you where you are and only makes things harder when you’re ready.</p>",
+      "hackney": "<p>Not at all. Lots of our members had never trained before. Your coach starts you where you are and only makes things harder when you’re ready.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Not at all. Lots of our members had never trained before. Your coach starts you where you are and only makes things harder when you’re ready.</p>",
+      "leytonstone": "<p>Not at all. Lots of our members had never trained before. Your coach starts you where you are and only makes things harder when you’re ready.</p>",
+      "hackney": "<p>Not at all. Lots of our members had never trained before. Your coach starts you where you are and only makes things harder when you’re ready.</p>"
+     }
+    },
+    {
+     "id": "will-i-keep-up",
+     "q": "Will I keep up as a beginner?",
+     "on": [
+      "kickstart"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Yes. Every exercise is adapted to your level, and your coach guides your technique in every session, so you’ll keep up from day one.</p>",
+      "south-woodford": "<p>Yes. Every exercise is adapted to your level, and your coach guides your technique in every session, so you’ll keep up from day one.</p>",
+      "leytonstone": "<p>Yes. Every exercise is adapted to your level, and your coach guides your technique in every session, so you’ll keep up from day one.</p>",
+      "hackney": "<p>Yes. Every exercise is adapted to your level, and your coach guides your technique in every session, so you’ll keep up from day one.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes. Every exercise is adapted to your level, and your coach guides your technique in every session, so you’ll keep up from day one.</p>",
+      "leytonstone": "<p>Yes. Every exercise is adapted to your level, and your coach guides your technique in every session, so you’ll keep up from day one.</p>",
+      "hackney": "<p>Yes. Every exercise is adapted to your level, and your coach guides your technique in every session, so you’ll keep up from day one.</p>"
+     }
+    },
+    {
+     "id": "never-been-to-a-gym",
+     "q": "I’ve never been to a gym. Will I feel out of place?",
+     "on": [
+      "home",
+      "landing"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Feeling nervous at the start is completely normal, and it soon passes. You won’t be left on your own: your first session is an intro with your coach, and from then on a coach is with you in every session. You’ll train alongside people much like you.</p>",
+      "south-woodford": "<p>Feeling nervous at the start is completely normal, and it soon passes. You won’t be left on your own: your first session is an intro with your coach, and from then on a coach is with you in every session. You’ll train alongside people much like you.</p>",
+      "leytonstone": "<p>Feeling nervous at the start is completely normal, and it soon passes. You won’t be left on your own: your first session is an intro with your coach, and from then on a coach is with you in every session. You’ll train alongside people much like you.</p>",
+      "hackney": "<p>Feeling nervous at the start is completely normal, and it soon passes. You won’t be left on your own: your first session is an intro with your coach, and from then on a coach is with you in every session. You’ll train alongside people much like you.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Feeling nervous at the start is completely normal, and it soon passes. You won’t be left on your own: your first session is an intro with your coach, and from then on a coach is with you in every session. You’ll train alongside people much like you.</p>",
+      "leytonstone": "<p>Feeling nervous at the start is completely normal, and it soon passes. You won’t be left on your own: your first session is an intro with your coach, and from then on a coach is with you in every session. You’ll train alongside people much like you.</p>",
+      "hackney": "<p>Feeling nervous at the start is completely normal, and it soon passes. You won’t be left on your own: your first session is an intro with your coach, and from then on a coach is with you in every session. You’ll train alongside people much like you.</p>"
+     }
+    },
+    {
+     "id": "gym-anxiety",
+     "q": "How do I get over gym anxiety?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Most gym nerves come from not knowing what to do and feeling watched. At Blueprint you’re never left to work it out: your coach plans the session and shows you every movement, and the groups are small, so everyone is busy with their own work. Starting with a call and an intro session means you know who you’ll see and what you’ll do before your first session.</p>",
+      "south-woodford": "<p>Most gym nerves come from not knowing what to do and feeling watched. At Blueprint you’re never left to work it out: your coach plans the session and shows you every movement, and the groups are small, so everyone is busy with their own work. Starting with a call and an intro session means you know who you’ll see and what you’ll do before your first session.</p>",
+      "leytonstone": "<p>Most gym nerves come from not knowing what to do and feeling watched. At Blueprint you’re never left to work it out: your coach plans the session and shows you every movement, and the groups are small, so everyone is busy with their own work. Starting with a call and an intro session means you know who you’ll see and what you’ll do before your first session.</p>",
+      "hackney": "<p>Most gym nerves come from not knowing what to do and feeling watched. At Blueprint you’re never left to work it out: your coach plans the session and shows you every movement, and the groups are small, so everyone is busy with their own work. Starting with a call and an intro session means you know who you’ll see and what you’ll do before your first session.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Most gym nerves come from not knowing what to do and feeling watched. At Blueprint you’re never left to work it out: your coach plans the session and shows you every movement, and the groups are small, so everyone is busy with their own work. Starting with a call and an intro session means you know who you’ll see and what you’ll do before your first session.</p>",
+      "leytonstone": "<p>Most gym nerves come from not knowing what to do and feeling watched. At Blueprint you’re never left to work it out: your coach plans the session and shows you every movement, and the groups are small, so everyone is busy with their own work. Starting with a call and an intro session means you know who you’ll see and what you’ll do before your first session.</p>",
+      "hackney": "<p>Most gym nerves come from not knowing what to do and feeling watched. At Blueprint you’re never left to work it out: your coach plans the session and shows you every movement, and the groups are small, so everyone is busy with their own work. Starting with a call and an intro session means you know who you’ll see and what you’ll do before your first session.</p>"
+     }
+    },
+    {
+     "id": "hate-the-gym",
+     "q": "What if I don’t like gyms?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Lots of our members felt the same. What puts people off is usually a busy gym floor, not knowing what to do, and nobody noticing whether you come or not. Here you book a session, a coach expects you, and the session is already written, so there’s nothing to work out on your own.</p>",
+      "south-woodford": "<p>Lots of our members felt the same. What puts people off is usually a busy gym floor, not knowing what to do, and nobody noticing whether you come or not. Here you book a session, a coach expects you, and the session is already written, so there’s nothing to work out on your own.</p>",
+      "leytonstone": "<p>Lots of our members felt the same. What puts people off is usually a busy gym floor, not knowing what to do, and nobody noticing whether you come or not. Here you book a session, a coach expects you, and the session is already written, so there’s nothing to work out on your own.</p>",
+      "hackney": "<p>Lots of our members felt the same. What puts people off is usually a busy gym floor, not knowing what to do, and nobody noticing whether you come or not. Here you book a session, a coach expects you, and the session is already written, so there’s nothing to work out on your own.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Lots of our members felt the same. What puts people off is usually a busy gym floor, not knowing what to do, and nobody noticing whether you come or not. Here you book a session, a coach expects you, and the session is already written, so there’s nothing to work out on your own.</p>",
+      "leytonstone": "<p>Lots of our members felt the same. What puts people off is usually a busy gym floor, not knowing what to do, and nobody noticing whether you come or not. Here you book a session, a coach expects you, and the session is already written, so there’s nothing to work out on your own.</p>",
+      "hackney": "<p>Lots of our members felt the same. What puts people off is usually a busy gym floor, not knowing what to do, and nobody noticing whether you come or not. Here you book a session, a coach expects you, and the session is already written, so there’s nothing to work out on your own.</p>"
+     }
+    },
+    {
+     "id": "joined-gyms-before",
+     "q": "I’ve joined gyms before and stopped going. Why would this be different?",
+     "on": [
+      "home",
+      "landing"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Because you don’t have to rely on motivation. There’s a time in your diary, a coach expecting you, and a small group who notice when you’re not there. Your plan is written for you, so you never have to decide what to do, and your coach checks in with you as you go.</p>",
+      "south-woodford": "<p>Because you don’t have to rely on motivation. There’s a time in your diary, a coach expecting you, and a small group who notice when you’re not there. Your plan is written for you, so you never have to decide what to do, and your coach checks in with you as you go.</p>",
+      "leytonstone": "<p>Because you don’t have to rely on motivation. There’s a time in your diary, a coach expecting you, and a small group who notice when you’re not there. Your plan is written for you, so you never have to decide what to do, and your coach checks in with you as you go.</p>",
+      "hackney": "<p>Because you don’t have to rely on motivation. There’s a time in your diary, a coach expecting you, and a small group who notice when you’re not there. Your plan is written for you, so you never have to decide what to do, and your coach checks in with you as you go.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Because you don’t have to rely on motivation. There’s a time in your diary, a coach expecting you, and a small group who notice when you’re not there. Your plan is written for you, so you never have to decide what to do, and your coach checks in with you as you go.</p>",
+      "leytonstone": "<p>Because you don’t have to rely on motivation. There’s a time in your diary, a coach expecting you, and a small group who notice when you’re not there. Your plan is written for you, so you never have to decide what to do, and your coach checks in with you as you go.</p>",
+      "hackney": "<p>Because you don’t have to rely on motivation. There’s a time in your diary, a coach expecting you, and a small group who notice when you’re not there. Your plan is written for you, so you never have to decide what to do, and your coach checks in with you as you go.</p>"
+     }
+    },
+    {
+     "id": "too-old",
+     "q": "Am I too old to start?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>No. Our members are all ages, and your coach starts you where you are, adapting every movement to what you can do now. Kate, 59, started with us after a stroke and now loves deadlifting.</p>",
+      "south-woodford": "<p>No. Our members are all ages, and your coach starts you where you are, adapting every movement to what you can do now. Kate, 59, started with us after a stroke and now loves deadlifting.</p>",
+      "leytonstone": "<p>No. Our members are all ages, and your coach starts you where you are, adapting every movement to what you can do now. Kate, 59, started with us after a stroke and now loves deadlifting.</p>",
+      "hackney": "<p>No. Our members are all ages, and your coach starts you where you are, adapting every movement to what you can do now. Kate, 59, started with us after a stroke and now loves deadlifting.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>No. Our members are all ages, and your coach starts you where you are, adapting every movement to what you can do now. Kate, 59, started with us after a stroke and now loves deadlifting.</p>",
+      "leytonstone": "<p>No. Our members are all ages, and your coach starts you where you are, adapting every movement to what you can do now. Kate, 59, started with us after a stroke and now loves deadlifting.</p>",
+      "hackney": "<p>No. Our members are all ages, and your coach starts you where you are, adapting every movement to what you can do now. Kate, 59, started with us after a stroke and now loves deadlifting.</p>"
+     }
+    },
+    {
+     "id": "busy",
+     "q": "I’m busy. Will I fit it in?",
+     "on": [
+      "kickstart",
+      "landing"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Lots of our members have full-time jobs and families. At South Woodford, sessions start between 6am and 8pm on weekdays, and between 8am and 10am on Saturday and Sunday. At Leytonstone, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. At Hackney, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday. You pick the sessions that fit your week and book them in the app.</p>",
+      "south-woodford": "<p>Lots of our members have full-time jobs and families. At South Woodford, sessions start between 6am and 8pm on weekdays, and between 8am and 10am on Saturday and Sunday, so you pick the sessions that fit your week and book them in the app.</p>",
+      "leytonstone": "<p>Lots of our members have full-time jobs and families. At Leytonstone, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday, so you pick the sessions that fit your week and book them in the app.</p>",
+      "hackney": "<p>Lots of our members have full-time jobs and families. At Hackney, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday, so you pick the sessions that fit your week and book them in the app.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Lots of our members have full-time jobs and families. At South Woodford, sessions start between 6am and 8pm on weekdays, and between 8am and 10am on Saturday and Sunday, so you pick the sessions that fit your week and book them in the app.</p>",
+      "leytonstone": "<p>Lots of our members have full-time jobs and families. At Leytonstone, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday, so you pick the sessions that fit your week and book them in the app.</p>",
+      "hackney": "<p>Lots of our members have full-time jobs and families. At Hackney, sessions start between 6am and 8pm on weekdays, and between 7am and 10am on Saturday, with no sessions on Sunday, so you pick the sessions that fit your week and book them in the app.</p>"
+     }
+    },
+    {
+     "id": "injury",
+     "q": "I have an injury or a health condition. Can I still train?",
+     "on": [
+      "home",
+      "kickstart",
+      "studio",
+      "landing"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Tell your coach on the call. We train members around injuries and health niggles all the time, and your coach will swap any movement that doesn’t suit you. Kate, 59, started with us after a stroke and now loves deadlifting.</p><p>If you’re under a doctor or physio for something, check with them that exercise is right for you. We coach fitness, not medical treatment.</p>",
+      "south-woodford": "<p>Tell your coach on the call. We train members around injuries and health niggles all the time, and your coach will swap any movement that doesn’t suit you. Kate, 59, started with us after a stroke and now loves deadlifting.</p><p>If you’re under a doctor or physio for something, check with them that exercise is right for you. We coach fitness, not medical treatment.</p>",
+      "leytonstone": "<p>Tell your coach on the call. We train members around injuries and health niggles all the time, and your coach will swap any movement that doesn’t suit you. Kate, 59, started with us after a stroke and now loves deadlifting.</p><p>If you’re under a doctor or physio for something, check with them that exercise is right for you. We coach fitness, not medical treatment.</p>",
+      "hackney": "<p>Tell your coach on the call. We train members around injuries and health niggles all the time, and your coach will swap any movement that doesn’t suit you. Kate, 59, started with us after a stroke and now loves deadlifting.</p><p>If you’re under a doctor or physio for something, check with them that exercise is right for you. We coach fitness, not medical treatment.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Tell your coach on the call. We train members around injuries and health niggles all the time, and your coach will swap any movement that doesn’t suit you. Kate, 59, started with us after a stroke and now loves deadlifting.</p><p>If you’re under a doctor or physio for something, check with them that exercise is right for you. We coach fitness, not medical treatment.</p>",
+      "leytonstone": "<p>Tell your coach on the call. We train members around injuries and health niggles all the time, and your coach will swap any movement that doesn’t suit you. Kate, 59, started with us after a stroke and now loves deadlifting.</p><p>If you’re under a doctor or physio for something, check with them that exercise is right for you. We coach fitness, not medical treatment.</p>",
+      "hackney": "<p>Tell your coach on the call. We train members around injuries and health niggles all the time, and your coach will swap any movement that doesn’t suit you. Kate, 59, started with us after a stroke and now loves deadlifting.</p><p>If you’re under a doctor or physio for something, check with them that exercise is right for you. We coach fitness, not medical treatment.</p>"
+     }
+    },
+    {
+     "id": "cheaper-gym",
+     "q": "Why not just join a cheaper gym?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>A budget gym is fine if all you need is equipment. Here, a coach who knows you plans your sessions and trains you, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, so you know what you’re doing and why, and someone notices how you’re getting on.</p>",
+      "south-woodford": "<p>A budget gym is fine if all you need is equipment. Here, a coach who knows you plans your sessions and trains you, with never more than six people per coach, so you know what you’re doing and why, and someone notices how you’re getting on.</p>",
+      "leytonstone": "<p>A budget gym is fine if all you need is equipment. Here, a coach who knows you plans your sessions and trains you, with never more than five people per coach, so you know what you’re doing and why, and someone notices how you’re getting on.</p>",
+      "hackney": "<p>A budget gym is fine if all you need is equipment. Here, a coach who knows you plans your sessions and trains you, with never more than five people per coach, so you know what you’re doing and why, and someone notices how you’re getting on.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>A budget gym is fine if all you need is equipment. Here, a coach who knows you plans your sessions and trains you, with never more than six people per coach, so you know what you’re doing and why, and someone notices how you’re getting on.</p>",
+      "leytonstone": "<p>A budget gym is fine if all you need is equipment. Here, a coach who knows you plans your sessions and trains you, with never more than five people per coach, so you know what you’re doing and why, and someone notices how you’re getting on.</p>",
+      "hackney": "<p>A budget gym is fine if all you need is equipment. Here, a coach who knows you plans your sessions and trains you, with never more than five people per coach, so you know what you’re doing and why, and someone notices how you’re getting on.</p>"
+     }
+    },
+    {
+     "id": "different-from-chain",
+     "q": "How is Blueprint different from a big chain gym or a leisure centre?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>At a chain gym or a leisure centre you get access to equipment and classes, and you work out the rest yourself. At Blueprint every session is coached and planned around you, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney, your progress is tracked with InBody scans, and your coach checks in with you. It’s closer to personal training than to a gym membership.</p>",
+      "south-woodford": "<p>At a chain gym or a leisure centre you get access to equipment and classes, and you work out the rest yourself. At Blueprint every session is coached and planned around you, with never more than six people per coach, your progress is tracked with InBody scans, and your coach checks in with you. It’s closer to personal training than to a gym membership.</p>",
+      "leytonstone": "<p>At a chain gym or a leisure centre you get access to equipment and classes, and you work out the rest yourself. At Blueprint every session is coached and planned around you, with never more than five people per coach, your progress is tracked with InBody scans, and your coach checks in with you. It’s closer to personal training than to a gym membership.</p>",
+      "hackney": "<p>At a chain gym or a leisure centre you get access to equipment and classes, and you work out the rest yourself. At Blueprint every session is coached and planned around you, with never more than five people per coach, your progress is tracked with InBody scans, and your coach checks in with you. It’s closer to personal training than to a gym membership.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>At a chain gym or a leisure centre you get access to equipment and classes, and you work out the rest yourself. At Blueprint every session is coached and planned around you, with never more than six people per coach, your progress is tracked with InBody scans, and your coach checks in with you. It’s closer to personal training than to a gym membership.</p>",
+      "leytonstone": "<p>At a chain gym or a leisure centre you get access to equipment and classes, and you work out the rest yourself. At Blueprint every session is coached and planned around you, with never more than five people per coach, your progress is tracked with InBody scans, and your coach checks in with you. It’s closer to personal training than to a gym membership.</p>",
+      "hackney": "<p>At a chain gym or a leisure centre you get access to equipment and classes, and you work out the rest yourself. At Blueprint every session is coached and planned around you, with never more than five people per coach, your progress is tracked with InBody scans, and your coach checks in with you. It’s closer to personal training than to a gym membership.</p>"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stronger",
+   "h": "Can I get stronger in my 40s, 50s and beyond?",
+   "items": [
+    {
+     "id": "too-late-to-lift",
+     "q": "Is it too late to start lifting weights at 40 or 50?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>No. You can get stronger at any age, and strength training is one of the best things you can do as you get older. Your coach starts you with the right weight for you and builds it up week by week, so it feels manageable from the first session.</p>",
+      "south-woodford": "<p>No. You can get stronger at any age, and strength training is one of the best things you can do as you get older. Your coach starts you with the right weight for you and builds it up week by week, so it feels manageable from the first session.</p>",
+      "leytonstone": "<p>No. You can get stronger at any age, and strength training is one of the best things you can do as you get older. Your coach starts you with the right weight for you and builds it up week by week, so it feels manageable from the first session.</p>",
+      "hackney": "<p>No. You can get stronger at any age, and strength training is one of the best things you can do as you get older. Your coach starts you with the right weight for you and builds it up week by week, so it feels manageable from the first session.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>No. You can get stronger at any age, and strength training is one of the best things you can do as you get older. Your coach starts you with the right weight for you and builds it up week by week, so it feels manageable from the first session.</p>",
+      "leytonstone": "<p>No. You can get stronger at any age, and strength training is one of the best things you can do as you get older. Your coach starts you with the right weight for you and builds it up week by week, so it feels manageable from the first session.</p>",
+      "hackney": "<p>No. You can get stronger at any age, and strength training is one of the best things you can do as you get older. Your coach starts you with the right weight for you and builds it up week by week, so it feels manageable from the first session.</p>"
+     }
+    },
+    {
+     "id": "women-over-40",
+     "q": "Is strength training good for women over 40?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Yes. Strength training helps you keep muscle and strength, which matters more as you get older. At Blueprint your coach adapts every session to you, in a small group.</p>",
+      "south-woodford": "<p>Yes. Strength training helps you keep muscle and strength, which matters more as you get older. At Blueprint your coach adapts every session to you, in a small group.</p>",
+      "leytonstone": "<p>Yes. Strength training helps you keep muscle and strength, which matters more as you get older. At Blueprint your coach adapts every session to you, in a small group.</p>",
+      "hackney": "<p>Yes. Strength training helps you keep muscle and strength, which matters more as you get older. At Blueprint your coach adapts every session to you, in a small group.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes. Strength training helps you keep muscle and strength, which matters more as you get older. At Blueprint your coach adapts every session to you, in a small group.</p>",
+      "leytonstone": "<p>Yes. Strength training helps you keep muscle and strength, which matters more as you get older. At Blueprint your coach adapts every session to you, in a small group.</p>",
+      "hackney": "<p>Yes. Strength training helps you keep muscle and strength, which matters more as you get older. At Blueprint your coach adapts every session to you, in a small group.</p>"
+     }
+    },
+    {
+     "id": "menopause",
+     "q": "Should I lift weights during the menopause?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Strength training is widely recommended through the menopause, and your coach will adapt your sessions to how you feel on the day. If you have symptoms you’re unsure about, it’s worth checking with your GP too.</p>",
+      "south-woodford": "<p>Strength training is widely recommended through the menopause, and your coach will adapt your sessions to how you feel on the day. If you have symptoms you’re unsure about, it’s worth checking with your GP too.</p>",
+      "leytonstone": "<p>Strength training is widely recommended through the menopause, and your coach will adapt your sessions to how you feel on the day. If you have symptoms you’re unsure about, it’s worth checking with your GP too.</p>",
+      "hackney": "<p>Strength training is widely recommended through the menopause, and your coach will adapt your sessions to how you feel on the day. If you have symptoms you’re unsure about, it’s worth checking with your GP too.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Strength training is widely recommended through the menopause, and your coach will adapt your sessions to how you feel on the day. If you have symptoms you’re unsure about, it’s worth checking with your GP too.</p>",
+      "leytonstone": "<p>Strength training is widely recommended through the menopause, and your coach will adapt your sessions to how you feel on the day. If you have symptoms you’re unsure about, it’s worth checking with your GP too.</p>",
+      "hackney": "<p>Strength training is widely recommended through the menopause, and your coach will adapt your sessions to how you feel on the day. If you have symptoms you’re unsure about, it’s worth checking with your GP too.</p>"
+     }
+    },
+    {
+     "id": "how-long-results",
+     "q": "How long does it take to see results?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Most people feel a difference within a few weeks: more energy, moving better and feeling more confident. Your InBody scan at the start gives you a baseline, so on the Kickstart you can see what’s changed rather than guess.</p>",
+      "south-woodford": "<p>Most people feel a difference within a few weeks: more energy, moving better and feeling more confident. Your InBody scan at the start gives you a baseline, so on the Kickstart you can see what’s changed rather than guess.</p>",
+      "leytonstone": "<p>Most people feel a difference within a few weeks: more energy, moving better and feeling more confident. Your InBody scan at the start gives you a baseline, so on the Kickstart you can see what’s changed rather than guess.</p>",
+      "hackney": "<p>Most people feel a difference within a few weeks: more energy, moving better and feeling more confident. Your InBody scan at the start gives you a baseline, so on the Kickstart you can see what’s changed rather than guess.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Most people feel a difference within a few weeks: more energy, moving better and feeling more confident. Your InBody scan at the start gives you a baseline, so on the Kickstart you can see what’s changed rather than guess.</p>",
+      "leytonstone": "<p>Most people feel a difference within a few weeks: more energy, moving better and feeling more confident. Your InBody scan at the start gives you a baseline, so on the Kickstart you can see what’s changed rather than guess.</p>",
+      "hackney": "<p>Most people feel a difference within a few weeks: more energy, moving better and feeling more confident. Your InBody scan at the start gives you a baseline, so on the Kickstart you can see what’s changed rather than guess.</p>"
+     }
+    },
+    {
+     "id": "bulky",
+     "q": "Will lifting weights make me bulky?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>No. Building a lot of muscle takes years of very specific training and eating. Lifting with a coach makes you stronger and fitter, and helps you feel more confident in your body.</p>",
+      "south-woodford": "<p>No. Building a lot of muscle takes years of very specific training and eating. Lifting with a coach makes you stronger and fitter, and helps you feel more confident in your body.</p>",
+      "leytonstone": "<p>No. Building a lot of muscle takes years of very specific training and eating. Lifting with a coach makes you stronger and fitter, and helps you feel more confident in your body.</p>",
+      "hackney": "<p>No. Building a lot of muscle takes years of very specific training and eating. Lifting with a coach makes you stronger and fitter, and helps you feel more confident in your body.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>No. Building a lot of muscle takes years of very specific training and eating. Lifting with a coach makes you stronger and fitter, and helps you feel more confident in your body.</p>",
+      "leytonstone": "<p>No. Building a lot of muscle takes years of very specific training and eating. Lifting with a coach makes you stronger and fitter, and helps you feel more confident in your body.</p>",
+      "hackney": "<p>No. Building a lot of muscle takes years of very specific training and eating. Lifting with a coach makes you stronger and fitter, and helps you feel more confident in your body.</p>"
+     }
+    },
+    {
+     "id": "lose-weight",
+     "q": "Will I lose weight?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Lots of our members do. Ryan lost 12kg, John lost two stone, and Felicity lost a stone and six inches from her waist. Training is part of it, and your coach also gives you practical nutrition guidance, without fad diets or meal plans to buy. Your InBody scans show what’s changing, not just your weight.</p>",
+      "south-woodford": "<p>Lots of our members do. Ryan lost 12kg, John lost two stone, and Felicity lost a stone and six inches from her waist. Training is part of it, and your coach also gives you practical nutrition guidance, without fad diets or meal plans to buy. Your InBody scans show what’s changing, not just your weight.</p>",
+      "leytonstone": "<p>Lots of our members do. Ryan lost 12kg, John lost two stone, and Felicity lost a stone and six inches from her waist. Training is part of it, and your coach also gives you practical nutrition guidance, without fad diets or meal plans to buy. Your InBody scans show what’s changing, not just your weight.</p>",
+      "hackney": "<p>Lots of our members do. Ryan lost 12kg, John lost two stone, and Felicity lost a stone and six inches from her waist. Training is part of it, and your coach also gives you practical nutrition guidance, without fad diets or meal plans to buy. Your InBody scans show what’s changing, not just your weight.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Lots of our members do. Ryan lost 12kg, John lost two stone, and Felicity lost a stone and six inches from her waist. Training is part of it, and your coach also gives you practical nutrition guidance, without fad diets or meal plans to buy. Your InBody scans show what’s changing, not just your weight.</p>",
+      "leytonstone": "<p>Lots of our members do. Ryan lost 12kg, John lost two stone, and Felicity lost a stone and six inches from her waist. Training is part of it, and your coach also gives you practical nutrition guidance, without fad diets or meal plans to buy. Your InBody scans show what’s changing, not just your weight.</p>",
+      "hackney": "<p>Lots of our members do. Ryan lost 12kg, John lost two stone, and Felicity lost a stone and six inches from her waist. Training is part of it, and your coach also gives you practical nutrition guidance, without fad diets or meal plans to buy. Your InBody scans show what’s changing, not just your weight.</p>"
+     }
+    }
+   ]
+  },
+  {
+   "id": "training",
+   "h": "What’s training at Blueprint like?",
+   "items": [
+    {
+     "id": "how-many-people",
+     "q": "How many people are in a session?",
+     "on": [
+      "home",
+      "kickstart",
+      "studio",
+      "locations"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>In a personal training session there are never more than six people to a coach at South Woodford, and never more than five at Leytonstone and Hackney.</p>",
+      "south-woodford": "<p>Never more than six of you to a coach in a personal training session at South Woodford, so your coach can watch how you move and change things for you.</p>",
+      "leytonstone": "<p>Never more than five of you to a coach in a personal training session at Leytonstone, so your coach can watch how you move and change things for you.</p>",
+      "hackney": "<p>Never more than five of you to a coach in a personal training session at Hackney, so your coach can watch how you move and change things for you.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Never more than six of you to a coach in a personal training session at South Woodford, so your coach can watch how you move and change things for you.</p>",
+      "leytonstone": "<p>Never more than five of you to a coach in a personal training session at Leytonstone, so your coach can watch how you move and change things for you.</p>",
+      "hackney": "<p>Never more than five of you to a coach in a personal training session at Hackney, so your coach can watch how you move and change things for you.</p>"
+     }
+    },
+    {
+     "id": "what-will-i-do",
+     "q": "What will I actually do in a session?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Strength training is at the heart of what we do, with conditioning and mobility alongside it. Your coach runs the session, demonstrates each exercise, and adjusts it to your level, and every session is part of a plan that builds week by week, so you actually get somewhere.</p>",
+      "south-woodford": "<p>Strength training is at the heart of what we do, with conditioning and mobility alongside it. Your coach runs the session, demonstrates each exercise, and adjusts it to your level, and every session is part of a plan that builds week by week, so you actually get somewhere.</p>",
+      "leytonstone": "<p>Strength training is at the heart of what we do, with conditioning and mobility alongside it. Your coach runs the session, demonstrates each exercise, and adjusts it to your level, and every session is part of a plan that builds week by week, so you actually get somewhere.</p>",
+      "hackney": "<p>Strength training is at the heart of what we do, with conditioning and mobility alongside it. Your coach runs the session, demonstrates each exercise, and adjusts it to your level, and every session is part of a plan that builds week by week, so you actually get somewhere.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Strength training is at the heart of what we do, with conditioning and mobility alongside it. Your coach runs the session, demonstrates each exercise, and adjusts it to your level, and every session is part of a plan that builds week by week, so you actually get somewhere.</p>",
+      "leytonstone": "<p>Strength training is at the heart of what we do, with conditioning and mobility alongside it. Your coach runs the session, demonstrates each exercise, and adjusts it to your level, and every session is part of a plan that builds week by week, so you actually get somewhere.</p>",
+      "hackney": "<p>Strength training is at the heart of what we do, with conditioning and mobility alongside it. Your coach runs the session, demonstrates each exercise, and adjusts it to your level, and every session is part of a plan that builds week by week, so you actually get somewhere.</p>"
+     }
+    },
+    {
+     "id": "classes",
+     "q": "Are there classes as well as personal training sessions?",
+     "on": [
+      "studio"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>At South Woodford and Leytonstone, members also get unlimited conditioning classes (TEAM sessions) on top of their personal training sessions.</p>",
+      "south-woodford": "<p>Yes. At South Woodford, members also get unlimited conditioning classes (we call them TEAM sessions) on top of their personal training sessions. <a href=\"https://blueprintfitnessldn.com/south-woodford/timetable/\">See the timetable</a>.</p>",
+      "leytonstone": "<p>Yes. At Leytonstone, members also get unlimited conditioning classes (we call them TEAM sessions) on top of their personal training sessions. <a href=\"https://blueprintfitnessldn.com/leytonstone/timetable/\">See the timetable</a>.</p>",
+      "hackney": "<p>At Hackney, your membership is built around small group personal training sessions. Unlimited TEAM classes are included at South Woodford and Leytonstone. <a href=\"https://blueprintfitnessldn.com/hackney/timetable/\">See the timetable</a>.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes. At South Woodford, members also get unlimited conditioning classes (we call them TEAM sessions) on top of their personal training sessions. <a href=\"https://blueprintfitnessldn.com/south-woodford/timetable/\">See the timetable</a>.</p>",
+      "leytonstone": "<p>Yes. At Leytonstone, members also get unlimited conditioning classes (we call them TEAM sessions) on top of their personal training sessions. <a href=\"https://blueprintfitnessldn.com/leytonstone/timetable/\">See the timetable</a>.</p>",
+      "hackney": "<p>At Hackney, your membership is built around small group personal training sessions. Unlimited TEAM classes are included at South Woodford and Leytonstone. <a href=\"https://blueprintfitnessldn.com/hackney/timetable/\">See the timetable</a>.</p>"
+     }
+    },
+    {
+     "id": "own-plan",
+     "q": "Will I get my own plan?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Yes. Before your first session you sit down with your coach, look at where you are now, your training history and any injuries, and your plan is built around that. It changes as you get stronger.</p>",
+      "south-woodford": "<p>Yes. Before your first session you sit down with your coach, look at where you are now, your training history and any injuries, and your plan is built around that. It changes as you get stronger.</p>",
+      "leytonstone": "<p>Yes. Before your first session you sit down with your coach, look at where you are now, your training history and any injuries, and your plan is built around that. It changes as you get stronger.</p>",
+      "hackney": "<p>Yes. Before your first session you sit down with your coach, look at where you are now, your training history and any injuries, and your plan is built around that. It changes as you get stronger.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes. Before your first session you sit down with your coach, look at where you are now, your training history and any injuries, and your plan is built around that. It changes as you get stronger.</p>",
+      "leytonstone": "<p>Yes. Before your first session you sit down with your coach, look at where you are now, your training history and any injuries, and your plan is built around that. It changes as you get stronger.</p>",
+      "hackney": "<p>Yes. Before your first session you sit down with your coach, look at where you are now, your training history and any injuries, and your plan is built around that. It changes as you get stronger.</p>"
+     }
+    },
+    {
+     "id": "how-do-i-book",
+     "q": "How do I book my sessions?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>In the booking app every member has access to. You can book up to 10 days ahead, right up until a session starts, and join a waitlist when a session is full. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">How booking works</a>.</p>",
+      "south-woodford": "<p>In the booking app every member has access to. You can book up to 10 days ahead, right up until a session starts, and join a waitlist when a session is full. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">How booking works</a>.</p>",
+      "leytonstone": "<p>In the booking app every member has access to. You can book up to 10 days ahead, right up until a session starts, and join a waitlist when a session is full. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">How booking works</a>.</p>",
+      "hackney": "<p>In the booking app every member has access to. You can book up to 10 days ahead, right up until a session starts, and join a waitlist when a session is full. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">How booking works</a>.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>In the booking app every member has access to. You can book up to 10 days ahead, right up until a session starts, and join a waitlist when a session is full. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">How booking works</a>.</p>",
+      "leytonstone": "<p>In the booking app every member has access to. You can book up to 10 days ahead, right up until a session starts, and join a waitlist when a session is full. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">How booking works</a>.</p>",
+      "hackney": "<p>In the booking app every member has access to. You can book up to 10 days ahead, right up until a session starts, and join a waitlist when a session is full. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">How booking works</a>.</p>"
+     }
+    },
+    {
+     "id": "cancel-session",
+     "q": "What if I can’t make a session I’ve booked?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Cancel in the app at least 9 hours before it starts, so someone on the waitlist can have the space. Cancelling later than that loses the booking, and the countdown pauses overnight, from 11pm to 5am. If something genuinely comes up, talk to your coach. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">The full booking and cancellation rules</a>.</p>",
+      "south-woodford": "<p>Cancel in the app at least 9 hours before it starts, so someone on the waitlist can have the space. Cancelling later than that loses the booking, and the countdown pauses overnight, from 11pm to 5am. If something genuinely comes up, talk to your coach. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">The full booking and cancellation rules</a>.</p>",
+      "leytonstone": "<p>Cancel in the app at least 9 hours before it starts, so someone on the waitlist can have the space. Cancelling later than that loses the booking, and the countdown pauses overnight, from 11pm to 5am. If something genuinely comes up, talk to your coach. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">The full booking and cancellation rules</a>.</p>",
+      "hackney": "<p>Cancel in the app at least 9 hours before it starts, so someone on the waitlist can have the space. Cancelling later than that loses the booking, and the countdown pauses overnight, from 11pm to 5am. If something genuinely comes up, talk to your coach. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">The full booking and cancellation rules</a>.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Cancel in the app at least 9 hours before it starts, so someone on the waitlist can have the space. Cancelling later than that loses the booking, and the countdown pauses overnight, from 11pm to 5am. If something genuinely comes up, talk to your coach. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">The full booking and cancellation rules</a>.</p>",
+      "leytonstone": "<p>Cancel in the app at least 9 hours before it starts, so someone on the waitlist can have the space. Cancelling later than that loses the booking, and the countdown pauses overnight, from 11pm to 5am. If something genuinely comes up, talk to your coach. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">The full booking and cancellation rules</a>.</p>",
+      "hackney": "<p>Cancel in the app at least 9 hours before it starts, so someone on the waitlist can have the space. Cancelling later than that loses the booking, and the countdown pauses overnight, from 11pm to 5am. If something genuinely comes up, talk to your coach. <a href=\"https://blueprintfitnessldn.com/members/bookings-cancellations/\">The full booking and cancellation rules</a>.</p>"
+     }
+    },
+    {
+     "id": "how-often",
+     "q": "How often should I train?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Most people start with two or three sessions a week. On the Kickstart you have 12 coached sessions over 30 days, and afterwards you choose a membership with 12, 8 or 4 sessions a month, whichever suits your life.</p>",
+      "south-woodford": "<p>Most people start with two or three sessions a week. On the Kickstart you have 12 coached sessions over 30 days, and afterwards you choose a membership with 12, 8 or 4 sessions a month, whichever suits your life.</p>",
+      "leytonstone": "<p>Most people start with two or three sessions a week. On the Kickstart you have 12 coached sessions over 30 days, and afterwards you choose a membership with 12, 8 or 4 sessions a month, whichever suits your life.</p>",
+      "hackney": "<p>Most people start with two or three sessions a week. On the Kickstart you have 12 coached sessions over 30 days, and afterwards you choose a membership with 12, 8 or 4 sessions a month, whichever suits your life.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Most people start with two or three sessions a week. On the Kickstart you have 12 coached sessions over 30 days, and afterwards you choose a membership with 12, 8 or 4 sessions a month, whichever suits your life.</p>",
+      "leytonstone": "<p>Most people start with two or three sessions a week. On the Kickstart you have 12 coached sessions over 30 days, and afterwards you choose a membership with 12, 8 or 4 sessions a month, whichever suits your life.</p>",
+      "hackney": "<p>Most people start with two or three sessions a week. On the Kickstart you have 12 coached sessions over 30 days, and afterwards you choose a membership with 12, 8 or 4 sessions a month, whichever suits your life.</p>"
+     }
+    },
+    {
+     "id": "inbody",
+     "q": "What is an InBody scan?",
+     "on": [
+      "kickstart"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>A body composition scan that shows more than the scales can, including muscle and body fat. You have one at your intro session, so you and your coach know where you’re starting, and members can track their results over time.</p>",
+      "south-woodford": "<p>A body composition scan that shows more than the scales can, including muscle and body fat. You have one at your intro session, so you and your coach know where you’re starting, and members can track their results over time.</p>",
+      "leytonstone": "<p>A body composition scan that shows more than the scales can, including muscle and body fat. You have one at your intro session, so you and your coach know where you’re starting, and members can track their results over time.</p>",
+      "hackney": "<p>A body composition scan that shows more than the scales can, including muscle and body fat. You have one at your intro session, so you and your coach know where you’re starting, and members can track their results over time.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>A body composition scan that shows more than the scales can, including muscle and body fat. You have one at your intro session, so you and your coach know where you’re starting, and members can track their results over time.</p>",
+      "leytonstone": "<p>A body composition scan that shows more than the scales can, including muscle and body fat. You have one at your intro session, so you and your coach know where you’re starting, and members can track their results over time.</p>",
+      "hackney": "<p>A body composition scan that shows more than the scales can, including muscle and body fat. You have one at your intro session, so you and your coach know where you’re starting, and members can track their results over time.</p>"
+     }
+    },
+    {
+     "id": "nutrition",
+     "q": "Do you help with food and nutrition?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Yes. On the Kickstart you get practical nutrition guidance, without fad diets or meal plans to buy. Members also have the nutrition resource centre and can ask for a nutrition consultation with a coach.</p>",
+      "south-woodford": "<p>Yes. On the Kickstart you get practical nutrition guidance, without fad diets or meal plans to buy. Members also have the nutrition resource centre and can ask for a nutrition consultation with a coach.</p>",
+      "leytonstone": "<p>Yes. On the Kickstart you get practical nutrition guidance, without fad diets or meal plans to buy. Members also have the nutrition resource centre and can ask for a nutrition consultation with a coach.</p>",
+      "hackney": "<p>Yes. On the Kickstart you get practical nutrition guidance, without fad diets or meal plans to buy. Members also have the nutrition resource centre and can ask for a nutrition consultation with a coach.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes. On the Kickstart you get practical nutrition guidance, without fad diets or meal plans to buy. Members also have the nutrition resource centre and can ask for a nutrition consultation with a coach.</p>",
+      "leytonstone": "<p>Yes. On the Kickstart you get practical nutrition guidance, without fad diets or meal plans to buy. Members also have the nutrition resource centre and can ask for a nutrition consultation with a coach.</p>",
+      "hackney": "<p>Yes. On the Kickstart you get practical nutrition guidance, without fad diets or meal plans to buy. Members also have the nutrition resource centre and can ask for a nutrition consultation with a coach.</p>"
+     }
+    },
+    {
+     "id": "check-ins",
+     "q": "Will someone check how I’m getting on?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Yes. On the Kickstart you have a one-to-one check-in with your head coach every week. As a member you have progress reviews and goal-setting, and a monthly check-in whenever you’d like one.</p>",
+      "south-woodford": "<p>Yes. On the Kickstart you have a one-to-one check-in with your head coach every week. As a member you have progress reviews and goal-setting, and a monthly check-in whenever you’d like one.</p>",
+      "leytonstone": "<p>Yes. On the Kickstart you have a one-to-one check-in with your head coach every week. As a member you have progress reviews and goal-setting, and a monthly check-in whenever you’d like one.</p>",
+      "hackney": "<p>Yes. On the Kickstart you have a one-to-one check-in with your head coach every week. As a member you have progress reviews and goal-setting, and a monthly check-in whenever you’d like one.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes. On the Kickstart you have a one-to-one check-in with your head coach every week. As a member you have progress reviews and goal-setting, and a monthly check-in whenever you’d like one.</p>",
+      "leytonstone": "<p>Yes. On the Kickstart you have a one-to-one check-in with your head coach every week. As a member you have progress reviews and goal-setting, and a monthly check-in whenever you’d like one.</p>",
+      "hackney": "<p>Yes. On the Kickstart you have a one-to-one check-in with your head coach every week. As a member you have progress reviews and goal-setting, and a monthly check-in whenever you’d like one.</p>"
+     }
+    },
+    {
+     "id": "community",
+     "q": "What are the people like?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Friendly, and much like you. “Everyone’s really friendly! I feel a lot more confident in myself and my fitness has improved so much,” says Georgia. Members get invited to workshops, events and socials too, and you’ll know everyone’s name inside a week.</p>",
+      "south-woodford": "<p>Friendly, and much like you. “Everyone’s really friendly! I feel a lot more confident in myself and my fitness has improved so much,” says Georgia. Members get invited to workshops, events and socials too, and you’ll know everyone’s name inside a week.</p>",
+      "leytonstone": "<p>Friendly, and much like you. “Everyone’s really friendly! I feel a lot more confident in myself and my fitness has improved so much,” says Georgia. Members get invited to workshops, events and socials too, and you’ll know everyone’s name inside a week.</p>",
+      "hackney": "<p>Friendly, and much like you. “Everyone’s really friendly! I feel a lot more confident in myself and my fitness has improved so much,” says Georgia. Members get invited to workshops, events and socials too, and you’ll know everyone’s name inside a week.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Friendly, and much like you. “Everyone’s really friendly! I feel a lot more confident in myself and my fitness has improved so much,” says Georgia. Members get invited to workshops, events and socials too, and you’ll know everyone’s name inside a week.</p>",
+      "leytonstone": "<p>Friendly, and much like you. “Everyone’s really friendly! I feel a lot more confident in myself and my fitness has improved so much,” says Georgia. Members get invited to workshops, events and socials too, and you’ll know everyone’s name inside a week.</p>",
+      "hackney": "<p>Friendly, and much like you. “Everyone’s really friendly! I feel a lot more confident in myself and my fitness has improved so much,” says Georgia. Members get invited to workshops, events and socials too, and you’ll know everyone’s name inside a week.</p>"
+     }
+    }
+   ]
+  },
+  {
+   "id": "start",
+   "h": "How do I start at Blueprint?",
+   "items": [
+    {
+     "id": "what-is-the-kickstart",
+     "q": "What is the 30-Day Kickstart?",
+     "on": [
+      "home",
+      "studio",
+      "landing"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>It’s the 30 days of small group personal training, planned around you, that everyone at Blueprint starts with, and it includes:</p><ul><li>a beginners’ intro session, with an InBody scan and a proper chat about your goals</li><li>12 coached personal training sessions, with never more than six people per coach at South Woodford, and never more than five at Leytonstone and Hackney</li><li>unlimited conditioning classes at South Woodford and Leytonstone</li><li>a one-to-one check-in with your head coach every week</li><li>practical nutrition guidance, without fad diets or meal plans to buy</li></ul><p>There’s no joining fee and no contract. <a href=\"https://blueprintfitnessldn.com/kickstart/\">More about the Kickstart</a>.</p>",
+      "south-woodford": "<p>It’s the 30 days of small group personal training, planned around you, that everyone at Blueprint starts with, and it includes:</p><ul><li>a beginners’ intro session, with an InBody scan and a proper chat about your goals</li><li>12 coached personal training sessions, with never more than six people per coach</li><li>unlimited conditioning classes</li><li>a one-to-one check-in with your head coach every week</li><li>practical nutrition guidance, without fad diets or meal plans to buy</li></ul><p>There’s no joining fee and no contract. <a href=\"https://blueprintfitnessldn.com/kickstart/\">More about the Kickstart</a>.</p>",
+      "leytonstone": "<p>It’s the 30 days of small group personal training, planned around you, that everyone at Blueprint starts with, and it includes:</p><ul><li>a beginners’ intro session, with an InBody scan and a proper chat about your goals</li><li>12 coached personal training sessions, with never more than five people per coach</li><li>unlimited conditioning classes</li><li>a one-to-one check-in with your head coach every week</li><li>practical nutrition guidance, without fad diets or meal plans to buy</li></ul><p>There’s no joining fee and no contract. <a href=\"https://blueprintfitnessldn.com/kickstart/\">More about the Kickstart</a>.</p>",
+      "hackney": "<p>It’s the 30 days of small group personal training, planned around you, that everyone at Blueprint starts with, and it includes:</p><ul><li>a beginners’ intro session, with an InBody scan and a proper chat about your goals</li><li>12 coached personal training sessions, with never more than five people per coach</li><li>a one-to-one check-in with your head coach every week</li><li>practical nutrition guidance, without fad diets or meal plans to buy</li></ul><p>There’s no joining fee and no contract. <a href=\"https://blueprintfitnessldn.com/kickstart/\">More about the Kickstart</a>.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>It’s how everyone starts at Blueprint: 30 days of small group personal training, planned around you. You start with an intro session and an InBody scan, then 12 coached sessions with never more than six people per coach, plus unlimited conditioning classes, a weekly check-in with your head coach and practical nutrition guidance. There’s no joining fee and no contract.</p>",
+      "leytonstone": "<p>It’s how everyone starts at Blueprint: 30 days of small group personal training, planned around you. You start with an intro session and an InBody scan, then 12 coached sessions with never more than five people per coach, plus unlimited conditioning classes, a weekly check-in with your head coach and practical nutrition guidance. There’s no joining fee and no contract.</p>",
+      "hackney": "<p>It’s how everyone starts at Blueprint: 30 days of small group personal training, planned around you. You start with an intro session and an InBody scan, then 12 coached sessions with never more than five people per coach, a weekly check-in with your head coach and practical nutrition guidance. There’s no joining fee and no contract.</p>"
+     }
+    },
+    {
+     "id": "kickstart-price",
+     "q": "How much is the 30-Day Kickstart?",
+     "on": [
+      "kickstart",
+      "studio",
+      "landing"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>It’s £149 at South Woodford and Leytonstone, and £129 at Hackney, for the whole month, with everything included, no joining fee and no contract at the end of it.</p>",
+      "south-woodford": "<p>It’s £149 at South Woodford, which is under £5 a day, for the whole month, with everything included, no joining fee and no contract at the end of it.</p>",
+      "leytonstone": "<p>It’s £149 at Leytonstone, which is under £5 a day, for the whole month, with everything included, no joining fee and no contract at the end of it.</p>",
+      "hackney": "<p>It’s £129 at Hackney, which is under £5 a day, for the whole month, with everything included, no joining fee and no contract at the end of it.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>The call’s free, and your coach will go through the 30-Day Kickstart and its price with you on it, once you both know it’s a good fit.</p>",
+      "leytonstone": "<p>The call’s free, and your coach will go through the 30-Day Kickstart and its price with you on it, once you both know it’s a good fit.</p>",
+      "hackney": "<p>The call’s free, and your coach will go through the 30-Day Kickstart and its price with you on it, once you both know it’s a good fit.</p>"
+     }
+    },
+    {
+     "id": "the-call",
+     "q": "What happens on the call?",
+     "on": [
+      "landing"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>It’s a relaxed phone call with a coach about where you are now and where you’d like to be, any injuries or worries, and what would suit you, and they’ll answer any questions you have. Then you sit down with your coach and get your plan before your first session.</p>",
+      "south-woodford": "<p>It’s a relaxed phone call with a coach about where you are now and where you’d like to be, any injuries or worries, and what would suit you, and they’ll answer any questions you have. Then you sit down with your coach and get your plan before your first session.</p>",
+      "leytonstone": "<p>It’s a relaxed phone call with a coach about where you are now and where you’d like to be, any injuries or worries, and what would suit you, and they’ll answer any questions you have. Then you sit down with your coach and get your plan before your first session.</p>",
+      "hackney": "<p>It’s a relaxed phone call with a coach about where you are now and where you’d like to be, any injuries or worries, and what would suit you, and they’ll answer any questions you have. Then you sit down with your coach and get your plan before your first session.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>It’s a relaxed phone call with a coach about where you are now and where you’d like to be, any injuries or worries, and what would suit you, and they’ll answer any questions you have. Then you sit down with your coach and get your plan before your first session.</p>",
+      "leytonstone": "<p>It’s a relaxed phone call with a coach about where you are now and where you’d like to be, any injuries or worries, and what would suit you, and they’ll answer any questions you have. Then you sit down with your coach and get your plan before your first session.</p>",
+      "hackney": "<p>It’s a relaxed phone call with a coach about where you are now and where you’d like to be, any injuries or worries, and what would suit you, and they’ll answer any questions you have. Then you sit down with your coach and get your plan before your first session.</p>"
+     }
+    },
+    {
+     "id": "why-call-first",
+     "q": "Why do you speak to everyone first?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>So your plan is built around you before your first session. It’s a quick chat about where you are and where you want to be, and we’ll find the best start for you.</p>",
+      "south-woodford": "<p>So your plan is built around you before your first session. It’s a quick chat about where you are and where you want to be, and we’ll find the best start for you.</p>",
+      "leytonstone": "<p>So your plan is built around you before your first session. It’s a quick chat about where you are and where you want to be, and we’ll find the best start for you.</p>",
+      "hackney": "<p>So your plan is built around you before your first session. It’s a quick chat about where you are and where you want to be, and we’ll find the best start for you.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>So your plan is built around you before your first session. It’s a quick chat about where you are and where you want to be, and we’ll find the best start for you.</p>",
+      "leytonstone": "<p>So your plan is built around you before your first session. It’s a quick chat about where you are and where you want to be, and we’ll find the best start for you.</p>",
+      "hackney": "<p>So your plan is built around you before your first session. It’s a quick chat about where you are and where you want to be, and we’ll find the best start for you.</p>"
+     }
+    },
+    {
+     "id": "first-session",
+     "q": "What happens at my first session?",
+     "on": [
+      "studio"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Your first session is your beginners’ intro: a proper welcome, an InBody scan and a chat with your coach about your goals, so your plan starts from where you are. Then you’re into your coached sessions.</p>",
+      "south-woodford": "<p>Your first session is your beginners’ intro: a proper welcome, an InBody scan and a chat with your coach about your goals, so your plan starts from where you are. Then you’re into your coached sessions.</p>",
+      "leytonstone": "<p>Your first session is your beginners’ intro: a proper welcome, an InBody scan and a chat with your coach about your goals, so your plan starts from where you are. Then you’re into your coached sessions.</p>",
+      "hackney": "<p>Your first session is your beginners’ intro: a proper welcome, an InBody scan and a chat with your coach about your goals, so your plan starts from where you are. Then you’re into your coached sessions.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Your first session is your beginners’ intro: a proper welcome, an InBody scan and a chat with your coach about your goals, so your plan starts from where you are. Then you’re into your coached sessions.</p>",
+      "leytonstone": "<p>Your first session is your beginners’ intro: a proper welcome, an InBody scan and a chat with your coach about your goals, so your plan starts from where you are. Then you’re into your coached sessions.</p>",
+      "hackney": "<p>Your first session is your beginners’ intro: a proper welcome, an InBody scan and a chat with your coach about your goals, so your plan starts from where you are. Then you’re into your coached sessions.</p>"
+     }
+    },
+    {
+     "id": "registering-commits",
+     "q": "Does registering commit me to anything?",
+     "on": [
+      "kickstart"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>No. Registering saves your place, and one of the team will give you a ring to chat about your goals and get your first session booked in.</p>",
+      "south-woodford": "<p>No. Registering saves your place, and one of the team will give you a ring to chat about your goals and get your first session booked in.</p>",
+      "leytonstone": "<p>No. Registering saves your place, and one of the team will give you a ring to chat about your goals and get your first session booked in.</p>",
+      "hackney": "<p>No. Registering saves your place, and one of the team will give you a ring to chat about your goals and get your first session booked in.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>No. Registering saves your place, and one of the team will give you a ring to chat about your goals and get your first session booked in.</p>",
+      "leytonstone": "<p>No. Registering saves your place, and one of the team will give you a ring to chat about your goals and get your first session booked in.</p>",
+      "hackney": "<p>No. Registering saves your place, and one of the team will give you a ring to chat about your goals and get your first session booked in.</p>"
+     }
+    },
+    {
+     "id": "after-30-days",
+     "q": "What happens after the 30 days?",
+     "on": [
+      "kickstart",
+      "memberships"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>You go through your results with your coach and choose the membership that suits you, with your next block of training planned the same way.</p>",
+      "south-woodford": "<p>You go through your results with your coach and choose the membership that suits you, with your next block of training planned the same way.</p>",
+      "leytonstone": "<p>You go through your results with your coach and choose the membership that suits you, with your next block of training planned the same way.</p>",
+      "hackney": "<p>You go through your results with your coach and choose the membership that suits you, with your next block of training planned the same way.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>You go through your results with your coach and choose the membership that suits you, with your next block of training planned the same way.</p>",
+      "leytonstone": "<p>You go through your results with your coach and choose the membership that suits you, with your next block of training planned the same way.</p>",
+      "hackney": "<p>You go through your results with your coach and choose the membership that suits you, with your next block of training planned the same way.</p>"
+     }
+    },
+    {
+     "id": "membership-prices",
+     "q": "How much is a membership?",
+     "on": [
+      "memberships",
+      "locations"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Prices depend on the studio. South Woodford: SGPT 12 (12 sessions a month) is £239 a month, SGPT 8 (8 sessions a month) is £219 a month, SGPT 4 (4 sessions a month) is £189 a month. Leytonstone: SGPT 12 (12 sessions a month) is £239 a month, SGPT 8 (8 sessions a month) is £219 a month, SGPT 4 (4 sessions a month) is £189 a month. Hackney: SGPT 12 (12 sessions a month) is £237 a month, SGPT 8 (8 sessions a month) is £203 a month, SGPT 4 (4 sessions a month) is £169 a month. <a href=\"https://blueprintfitnessldn.com/memberships/\">Memberships at each studio</a>.</p>",
+      "south-woodford": "<p>At South Woodford: SGPT 12 (12 sessions a month) is £239 a month, SGPT 8 (8 sessions a month) is £219 a month, SGPT 4 (4 sessions a month) is £189 a month. <a href=\"https://blueprintfitnessldn.com/memberships/south-woodford/\">Everything a membership includes</a>.</p>",
+      "leytonstone": "<p>At Leytonstone: SGPT 12 (12 sessions a month) is £239 a month, SGPT 8 (8 sessions a month) is £219 a month, SGPT 4 (4 sessions a month) is £189 a month. <a href=\"https://blueprintfitnessldn.com/memberships/leytonstone/\">Everything a membership includes</a>.</p>",
+      "hackney": "<p>At Hackney: SGPT 12 (12 sessions a month) is £237 a month, SGPT 8 (8 sessions a month) is £203 a month, SGPT 4 (4 sessions a month) is £169 a month. Founders’ prices, while the founders offer runs. <a href=\"https://blueprintfitnessldn.com/memberships/hackney/\">Everything a membership includes</a>.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>At South Woodford: SGPT 12 (12 sessions a month) is £239 a month, SGPT 8 (8 sessions a month) is £219 a month, SGPT 4 (4 sessions a month) is £189 a month. <a href=\"https://blueprintfitnessldn.com/memberships/south-woodford/\">Everything a membership includes</a>.</p>",
+      "leytonstone": "<p>At Leytonstone: SGPT 12 (12 sessions a month) is £239 a month, SGPT 8 (8 sessions a month) is £219 a month, SGPT 4 (4 sessions a month) is £189 a month. <a href=\"https://blueprintfitnessldn.com/memberships/leytonstone/\">Everything a membership includes</a>.</p>",
+      "hackney": "<p>At Hackney: SGPT 12 (12 sessions a month) is £237 a month, SGPT 8 (8 sessions a month) is £203 a month, SGPT 4 (4 sessions a month) is £169 a month. Founders’ prices, while the founders offer runs. <a href=\"https://blueprintfitnessldn.com/memberships/hackney/\">Everything a membership includes</a>.</p>"
+     }
+    },
+    {
+     "id": "membership-includes",
+     "q": "What does a membership include?",
+     "on": [
+      "memberships"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Your personal training sessions each month (12, 8 or 4), unlimited TEAM classes at South Woodford and Leytonstone, a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.</p>",
+      "south-woodford": "<p>Your personal training sessions each month (12, 8 or 4), unlimited TEAM classes, a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.</p>",
+      "leytonstone": "<p>Your personal training sessions each month (12, 8 or 4), unlimited TEAM classes, a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.</p>",
+      "hackney": "<p>Your personal training sessions each month (12, 8 or 4), a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Your personal training sessions each month (12, 8 or 4), unlimited TEAM classes, a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.</p>",
+      "leytonstone": "<p>Your personal training sessions each month (12, 8 or 4), unlimited TEAM classes, a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.</p>",
+      "hackney": "<p>Your personal training sessions each month (12, 8 or 4), a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.</p>"
+     }
+    },
+    {
+     "id": "contract",
+     "q": "Is there a contract?",
+     "on": [
+      "memberships"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Not on the Kickstart. Memberships after it have a minimum three-month commitment, then roll monthly, with 30 days’ notice to cancel. <a href=\"https://blueprintfitnessldn.com/members/terms/\">Membership terms</a>.</p>",
+      "south-woodford": "<p>Not on the Kickstart. Memberships after it have a minimum three-month commitment, then roll monthly, with 30 days’ notice to cancel. <a href=\"https://blueprintfitnessldn.com/members/terms/\">Membership terms</a>.</p>",
+      "leytonstone": "<p>Not on the Kickstart. Memberships after it have a minimum three-month commitment, then roll monthly, with 30 days’ notice to cancel. <a href=\"https://blueprintfitnessldn.com/members/terms/\">Membership terms</a>.</p>",
+      "hackney": "<p>Not on the Kickstart. Memberships after it have a minimum three-month commitment, then roll monthly, with 30 days’ notice to cancel. <a href=\"https://blueprintfitnessldn.com/members/terms/\">Membership terms</a>.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Not on the Kickstart. Memberships after it have a minimum three-month commitment, then roll monthly, with 30 days’ notice to cancel. <a href=\"https://blueprintfitnessldn.com/members/terms/\">Membership terms</a>.</p>",
+      "leytonstone": "<p>Not on the Kickstart. Memberships after it have a minimum three-month commitment, then roll monthly, with 30 days’ notice to cancel. <a href=\"https://blueprintfitnessldn.com/members/terms/\">Membership terms</a>.</p>",
+      "hackney": "<p>Not on the Kickstart. Memberships after it have a minimum three-month commitment, then roll monthly, with 30 days’ notice to cancel. <a href=\"https://blueprintfitnessldn.com/members/terms/\">Membership terms</a>.</p>"
+     }
+    },
+    {
+     "id": "discounts",
+     "q": "Do you have any discounts?",
+     "on": [
+      "memberships"
+     ],
+     "studios": null,
+     "a": {
+      "all": "<p>Yes: 10% off for couples in the same household, NHS and services, on SGPT memberships only.</p>",
+      "south-woodford": "<p>Yes: 10% off for couples in the same household, NHS and services, on SGPT memberships only.</p>",
+      "leytonstone": "<p>Yes: 10% off for couples in the same household, NHS and services, on SGPT memberships only.</p>",
+      "hackney": "<p>Yes: 10% off for couples in the same household, NHS and services, on SGPT memberships only.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Yes: 10% off for couples in the same household, NHS and services, on SGPT memberships only.</p>",
+      "leytonstone": "<p>Yes: 10% off for couples in the same household, NHS and services, on SGPT memberships only.</p>",
+      "hackney": "<p>Yes: 10% off for couples in the same household, NHS and services, on SGPT memberships only.</p>"
+     }
+    },
+    {
+     "id": "cancel-membership",
+     "q": "How do I cancel or pause my membership?",
+     "on": [],
+     "studios": null,
+     "a": {
+      "all": "<p>Memberships need 30 days’ notice to cancel, after the first three months. <a href=\"https://blueprintfitnessldn.com/members/cancel/\">How to cancel or change your membership</a>, or speak to your coach.</p>",
+      "south-woodford": "<p>Memberships need 30 days’ notice to cancel, after the first three months. <a href=\"https://blueprintfitnessldn.com/members/cancel/\">How to cancel or change your membership</a>, or speak to your coach.</p>",
+      "leytonstone": "<p>Memberships need 30 days’ notice to cancel, after the first three months. <a href=\"https://blueprintfitnessldn.com/members/cancel/\">How to cancel or change your membership</a>, or speak to your coach.</p>",
+      "hackney": "<p>Memberships need 30 days’ notice to cancel, after the first three months. <a href=\"https://blueprintfitnessldn.com/members/cancel/\">How to cancel or change your membership</a>, or speak to your coach.</p>"
+     },
+     "landing": {
+      "south-woodford": "<p>Memberships need 30 days’ notice to cancel, after the first three months. <a href=\"https://blueprintfitnessldn.com/members/cancel/\">How to cancel or change your membership</a>, or speak to your coach.</p>",
+      "leytonstone": "<p>Memberships need 30 days’ notice to cancel, after the first three months. <a href=\"https://blueprintfitnessldn.com/members/cancel/\">How to cancel or change your membership</a>, or speak to your coach.</p>",
+      "hackney": "<p>Memberships need 30 days’ notice to cancel, after the first three months. <a href=\"https://blueprintfitnessldn.com/members/cancel/\">How to cancel or change your membership</a>, or speak to your coach.</p>"
+     }
+    }
+   ]
+  }
+ ]
+}

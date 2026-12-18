@@ -1,6 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
 import Schema from "../components/Schema.astro";
+import { studios } from "../data/studios";
+const [sw, ls, hk] = ["south-woodford", "leytonstone", "hackney"].map((k) => studios.find((s) => s.slug === k)!);
 import { url } from "../lib/url";
 ---
 <Base
@@ -27,21 +29,21 @@ import { url } from "../lib/url";
           <p class="annotation" style="margin:0">South Woodford</p>
           <h2 class="h-3">4 Raven Road</h2>
           <p>South Woodford, London E18 1HB<br>
-             Sessions 6am&ndash;9pm daily<br>
+             {sw.hours}<br>
              <a href="mailto:southwoodford@blueprintfitnessldn.com">southwoodford@blueprintfitnessldn.com</a></p>
         </article>
         <article class="card">
           <p class="annotation" style="margin:0">Leytonstone</p>
           <h2 class="h-3">Unit 3, Hitchcock Business Centre</h2>
           <p>Leytonstone High Road, London E11 4RE<br>
-             Early, daytime, evening &amp; weekends<br>
+             {ls.hours}<br>
              <a href="mailto:leytonstone@blueprintfitnessldn.com">leytonstone@blueprintfitnessldn.com</a></p>
         </article>
         <article class="card">
           <p class="annotation" style="margin:0">Hackney</p>
           <h2 class="h-3">Arch 195, Morning Lane</h2>
           <p>Hackney, London E9 6LJ<br>
-             Mon&ndash;Fri 6am&ndash;9pm &middot; Sat 8&ndash;11am &middot; Closed Sunday<br>
+             {hk.hours}<br>
              <a href="mailto:hackney@blueprintfitnessldn.com">hackney@blueprintfitnessldn.com</a></p>
         </article>
       </div>

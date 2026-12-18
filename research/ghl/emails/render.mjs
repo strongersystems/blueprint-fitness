@@ -25,7 +25,7 @@ export const STUDIOS = {
     slug: 'south-woodford', name: 'South Woodford', coach: 'Stu', perCoach: 6, perCoachWord: 'six',
     email: 'southwoodford@blueprintfitnessldn.com', whatsapp: '447538298457',
     address: '4 Raven Road, South Woodford, London', postcode: 'E18 1HB',
-    hours: 'Open 6am–9pm, every day', signup: 'signup-southwoodford',
+    hours: 'Sessions Mon–Fri 6am–8pm · Sat & Sun 8–10am', /* from the timetable, 18 Dec 2026 (hours-from-timetable.mjs) */ signup: 'signup-southwoodford',
     prices: { sgpt12: '£239', sgpt8: '£219', sgpt4: '£189' },
     pricingNote: null,
     teamSessions: true,
@@ -36,7 +36,7 @@ export const STUDIOS = {
     slug: 'leytonstone', name: 'Leytonstone', coach: 'Stu', perCoach: 5, perCoachWord: 'five',
     email: 'leytonstone@blueprintfitnessldn.com', whatsapp: '447947790035',
     address: 'Unit 3, Hitchcock Business Centre, Leytonstone', postcode: 'E11 4RE',
-    hours: 'Open early ’til late, 7 days a week', signup: 'signup-leytonstone',
+    hours: 'Sessions Mon–Fri 6am–8pm · Sat 7–10am · No Sunday sessions', signup: 'signup-leytonstone',
     prices: { sgpt12: '£239', sgpt8: '£219', sgpt4: '£189' },
     pricingNote: null,
     teamSessions: true,
@@ -49,7 +49,7 @@ export const STUDIOS = {
     address: 'Arch 195, Morning Lane, Hackney, London', postcode: 'E9 6LJ',
     /* Hackney is closed on Sundays and has no 100+ weekly session count —
        the old templates claimed both, for every studio. */
-    hours: 'Mon–Fri 6am–9pm · Sat 8–11am · Closed Sunday', signup: 'signup-hackney',
+    hours: 'Sessions Mon–Fri 6am–8pm · Sat 7–10am · No Sunday sessions', signup: 'signup-hackney',
     /* Hackney is dearer at every tier — this is why the site has a memberships
        page per studio rather than one shared price list. */
     /* founders' rates (Nick, Oct 2026); £279/£239/£199 after the offer. Keep in

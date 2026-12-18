@@ -7,6 +7,8 @@
  *
  * Adding a fourth studio = one entry here; every route generates itself.
  */
+import { sessionsLine } from './timetables';
+
 export interface Studio {
   slug: string;
   name: string;
@@ -131,13 +133,12 @@ export const studios: Studio[] = [
     lng: 0.036263,
     email: 'southwoodford@blueprintfitnessldn.com',
     whatsapp: '447538298457',
-    hours: 'Open 6am–9pm every day, with 100+ sessions a week',
-    openingHours: [
-      { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '06:00', closes: '21:00' },
-    ],
+    /* Was "Open 6am–9pm every day, with 100+ sessions a week"; the timetable shows neither (18 Dec 2026). */
+    hours: sessionsLine('south-woodford'),
+    openingHours: null,
     openDaysLine: '7 days a week',
-    weeklySessions: '100+',
-    classesLine: 'Unlimited classes on top, with 100+ a week',
+    weeklySessions: null,
+    classesLine: 'Unlimited classes on top of your sessions',
     teamSessions: true,
     pricingNote: null,
     reassure: { emphasis: 'completely normal', tail: 'and it soon passes.' },
@@ -174,12 +175,12 @@ export const studios: Studio[] = [
     lng: 0.009025,
     email: 'leytonstone@blueprintfitnessldn.com',
     whatsapp: '447947790035',
-    hours: 'Open early ’til late, 7 days a week',
+    hours: sessionsLine('leytonstone'),   /* was "Open early 'til late, 7 days a week"; no Sunday sessions on the timetable */
     /* "early 'til late" is not a time; the team need to confirm the real ones. */
     openingHours: null,
-    openDaysLine: '7 days a week',
-    weeklySessions: '100+',
-    classesLine: 'Unlimited classes on top, with 100+ a week',
+    openDaysLine: 'Monday to Saturday',
+    weeklySessions: null,
+    classesLine: 'Unlimited classes on top of your sessions',
     teamSessions: true,
     pricingNote: null,
     reassure: { emphasis: 'completely normal', tail: 'and it soon passes.' },
@@ -216,10 +217,11 @@ export const studios: Studio[] = [
     lng: -0.050239,
     email: 'hackney@blueprintfitnessldn.com',
     whatsapp: '447944690356',
-    hours: 'Mon–Fri 6am–9pm · Sat 8–11am · Closed Sunday',
+    /* Was "Mon–Fri 6am–9pm · Sat 8–11am · Closed Sunday"; the team's Nov 2026 timetable has a 7am Saturday session. */
+    hours: sessionsLine('hackney'),
     openingHours: [
       { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '06:00', closes: '21:00' },
-      { days: ['Saturday'], opens: '08:00', closes: '11:00' },
+      { days: ['Saturday'], opens: '07:00', closes: '11:00' },
     ],
     openDaysLine: 'Monday to Saturday',
     weeklySessions: null,

@@ -139,3 +139,25 @@ export function typesUsed(t: Timetable): ClassType[] {
   }
   return Object.values(classTypes).filter((c) => keys.has(c.key));
 }
+
+/**
+ * When a studio's sessions run, in the short form the studio cards use, read from
+ * its own grid (first and last start times) so the cards can never say more than
+ * the timetable does, e.g. "Sessions Mon–Fri 6am–8pm · Sat 7–10am · No Sunday sessions".
+ * These are session start times, not opening hours, which nobody has confirmed for
+ * South Woodford or Leytonstone (Matt, 18 Dec 2026: fix the "every day" and "100+" claims).
+ */
+export function sessionsLine(slug: string): string {
+  const t = timetables[slug];
+  const short = (x: string) => x.replace(':00', '');
+  const range = (rows: Slot[], day?: string) => {
+    const ts = rows.filter((r) => (day ? r.days[day]?.length : Object.values(r.days).some((l) => l.length))).map((r) => short(r.time));
+    if (!ts.length) return '';
+    const [a, b] = [ts[0], ts[ts.length - 1]];
+    return a.slice(-2) === b.slice(-2) ? `${a.slice(0, -2)}–${b}` : `${a}–${b}`;
+  };
+  const days = t.weekendCols.filter((d) => t.weekend.some((r) => r.days[d]?.length));
+  const spans = days.map((d) => range(t.weekend, d));
+  const we = !days.length ? [] : spans.every((x) => x === spans[0]) ? [`${days.join(' & ')} ${spans[0]}`] : days.map((d, i) => `${d} ${spans[i]}`);
+  return ['Sessions Mon–Fri ' + range(t.weekdays), ...we, ...(days.includes('Sun') ? [] : ['No Sunday sessions'])].join(' · ');
+}

@@ -92,6 +92,8 @@ export interface Studio {
   /** short line used as the eyebrow on studio pages */
   eyebrow: string;
   blurb: string;
+  /** the one sentence under the Kickstart page headline (28 Nov 2026: the two hero paragraphs merged into one) */
+  heroLine: string;
   /** hero + supporting imagery (files already in public/img) */
   heroImage: string;
   heroImageAlt: string;
@@ -142,6 +144,7 @@ export const studios: Studio[] = [
     memberships: { sgpt12: '£239', sgpt8: '£219', sgpt4: '£189' },
     kickstartPrice: '£149',
     eyebrow: 'Where it all started',
+    heroLine: 'The original Blueprint, where you train in a small group of no more than six with a coach who plans every session around you.',
     blurb:
       'The original Blueprint, with a thriving community and coached group training built around strength, conditioning and consistency.',
     heroImage: 'img/bf-sw-session.jpg',
@@ -183,6 +186,7 @@ export const studios: Studio[] = [
     memberships: { sgpt12: '£239', sgpt8: '£219', sgpt4: '£189' },
     kickstartPrice: '£149',
     eyebrow: 'Progress you can measure',
+    heroLine: 'Train in a small group of no more than five, with a programme written around you and progress you can measure.',
     blurb:
       'Small group coaching built around progress you can measure, with programmes written by coaches who genuinely care how you’re getting on.',
     heroImage: 'img/bf-bench-room.jpg',
@@ -234,6 +238,7 @@ export const studios: Studio[] = [
        update the form's product price in GHL so all three agree. */
     kickstartPrice: '£129',
     eyebrow: 'The newest one, now open',
+    heroLine: 'Our newest studio, in a railway arch off Morning Lane, where you train in a small group of no more than five on brand-new kit.',
     blurb:
       'Our newest studio, tucked into a railway arch just off Morning Lane, with the same warm welcome and brand-new kit.',
     heroImage: 'img/bf-arch-floor.jpg',

@@ -1628,3 +1628,12 @@ body.no-js .members-form-note{display:block}
 .on-dark .gh-list li{border-color:rgba(234,241,251,.16)}
 .on-dark .gh-time b{color:#5EA2FF}
 .getting-here.centre{margin:2rem auto 0;text-align:left}
+
+/* 28 Nov 2026 hero tidy: one label style, header note small and plain, stats in even columns */
+.hdr-label{font-size:.85rem;font-weight:600;color:var(--grey,#3D4A63);letter-spacing:.01em;white-space:nowrap}
+@media (max-width:640px){.hdr-label{display:none}}
+.hero-draft .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:30rem}
+.hero-draft .hero-stats .stat{min-width:0}
+.hero-draft .hero-stats .l{display:block;margin-top:.15rem;font-size:.85rem;letter-spacing:0;text-transform:none;font-weight:600;color:#9FC4FF;line-height:1.3}
+/* an underlined phrase in a heading may wrap on small phones (it pushed the page sideways at 320px) */
+@media (max-width:400px){.draft-u{white-space:normal;display:inline}}

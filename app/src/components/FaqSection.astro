@@ -1,0 +1,33 @@
+---
+/**
+ * An FAQ section for a page: a heading, the questions this page shows (data/faq.ts,
+ * by `on`), their FAQPage structured data, and a link to every question on /faq/.
+ */
+import Faq from './Faq.astro';
+import type { Studio } from '../data/studios';
+import type { FaqPlace } from '../data/faq-lib';
+import { faqFor } from '../data/faq';
+import { url } from '../lib/url';
+
+interface Props { place: FaqPlace; studio?: Studio; kicker?: string; title?: string; tone?: string; id?: string }
+const { place, studio, kicker = 'Questions', title, tone = 'on-mist', id = 'questions' } = Astro.props;
+const items = faqFor(place, studio);
+const h = title ?? (studio ? `Questions about Blueprint ${studio.name}` : 'Questions people ask us');
+---
+{items.length > 0 && (
+  <section class={`section ${tone}`} id={id}>
+    <div class="container" style="max-width:52rem">
+      <div class="sec-head">
+        <p class="dim">{kicker}</p>
+        <h2 class="h-1">{h}</h2>
+      </div>
+      <Faq items={items} studio={studio} />
+      <p class="faq-more"><a href={url('faq/')}>All our questions and answers &rarr;</a></p>
+    </div>
+  </section>
+)}
+<style>
+  .faq-more { margin: 1.6rem 0 0; font-weight: 700; }
+  .faq-more a { color: var(--blue); text-decoration: none; }
+  .faq-more a:hover { text-decoration: underline; text-underline-offset: 3px; }
+</style>

@@ -607,7 +607,8 @@ body.menu-locked .site-header .btn-primary{visibility:hidden}
    ============================================================ */
 .faq{border-top:1px solid rgba(16,27,47,.1)}
 .faq-item{border-bottom:1px solid rgba(16,27,47,.1)}
-.faq-item>button{
+.faq-item .faq-h{margin:0;font:inherit;letter-spacing:normal;text-transform:none}
+.faq-item>button,.faq-item>.faq-h>button{
   width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
   padding:1.15rem .2rem;text-align:left;
   font-weight:700;font-size:1.02rem;

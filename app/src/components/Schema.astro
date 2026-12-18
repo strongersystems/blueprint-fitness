@@ -23,6 +23,11 @@ import type { Studio } from '../data/studios';
 import { studios as allStudios, mapLink } from '../data/studios';
 import { tiers, priceOf } from '../data/memberships';
 import { site } from '../data/site';
+import gettingHere from '../data/gettingHere.json';
+
+/* The areas a studio serves, for local search: its own district and the places in
+   its Getting here list (stations named by their area). */
+const served = (s: Studio) => [...new Set([s.locality, ...((gettingHere as unknown as Record<string, { place: string }[]>)[s.slug] || []).map((r) => r.place.replace(/ station$/, ''))])];
 
 interface Props {
   studio?: Studio;
@@ -41,6 +46,8 @@ const gym = (s: Studio) => ({
   '@type': 'ExerciseGym',
   '@id': `${SITE}/#${s.slug}`,
   name: `Blueprint Fitness ${s.name}`,
+  description: s.heroLine,
+  areaServed: served(s).map((n) => ({ '@type': 'Place', name: n })),
   url: `${SITE}/memberships/${s.slug}/`,
   image: `${SITE}/${s.heroImage}`,
   email: s.email,

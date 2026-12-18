@@ -16,4 +16,20 @@ Allow: /
 # this site qualifies: /admin is encrypted client-side, and the members pages
 # are simply not interesting.
 
+# AI search and assistants are welcome (Matt, 18 Dec 2026: "maximise AIO"). They
+# are already covered by "User-agent: *" above; naming them makes it explicit.
+# What they should know about us is in /llms.txt.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://blueprintfitnessldn.com/sitemap.xml

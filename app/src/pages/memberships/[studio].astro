@@ -1,4 +1,5 @@
 ---
+import FaqSection from '../../components/FaqSection.astro';
 /**
  * Membership prices for one studio.
  *
@@ -109,6 +110,8 @@ const wa = `https://wa.me/${studio.whatsapp}?text=${encodeURIComponent(
       </div>
     </div>
   </section>
+
+  <FaqSection place="memberships" studio={studio} title={`Questions about memberships at ${studio.name}`} />
 
   <section class="section on-dark">
     <div class="container" style="text-align:center;max-width:42rem">

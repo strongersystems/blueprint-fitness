@@ -1,4 +1,5 @@
 ---
+import FaqSection from '../components/FaqSection.astro';
 import Base from "../layouts/Base.astro";
 import Schema from "../components/Schema.astro";
 import { studios, kickstartPriceLine } from "../data/studios";
@@ -170,7 +171,7 @@ import { url } from "../lib/url";
             <p class="jtag">Week 2: proper coaching, every session</p>
             <h3 class="h-3">Personal training, in good company.</h3>
             <p>Your coach knows your name, your goals and your numbers, and adapts every exercise
-              to suit you, with plenty of encouragement from the four training beside you.</p>
+              to suit you, with plenty of encouragement from the others training beside you.</p>
             <span class="note-tag">coach&rsquo;s note: we track your weights, so you never have
               to guess.</span>
             <div class="plan-frame" style="aspect-ratio:16/10;max-width:30rem;margin-top:1rem">
@@ -417,66 +418,8 @@ import { url } from "../lib/url";
     </div>
   </section>
 
-  <!-- ===== objection FAQ ===== -->
-  <section class="section on-mist">
-    <div class="container" style="max-width:52rem">
-      <div class="sec-head">
-        <p class="dim">Before you ask</p>
-        <h2 class="h-1">Fair <span class="draft-u hl">questions</span></h2>
-      </div>
-      <div class="faq">
-        <div class="faq-item">
-          <button type="button">
-            <span>Will I keep up as a beginner?</span>
-            <span class="chev" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-a"><p>Absolutely. Every exercise is adapted to your level, and your coach
-            guides your technique in every session, so you&rsquo;ll keep up from day one.</p></div>
-        </div>
-        <div class="faq-item">
-          <button type="button">
-            <span>What if I&rsquo;m not free at fixed class times?</span>
-            <span class="chev" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-a"><p>There are over 100 sessions a week, from 6am to 9pm, seven days a
-            week, so you can come to whichever three suit you each week.</p></div>
-        </div>
-        <div class="faq-item">
-          <button type="button">
-            <span>Is it really personal training if there are 5 or 6 people?</span>
-            <span class="chev" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-a"><p>Yes. You follow a programme written around your goals, and your
-            coach gives you feedback and adjusts things for you all through the session, so you
-            get the attention of personal training with the energy of a small group.</p></div>
-        </div>
-        <div class="faq-item">
-          <button type="button">
-            <span>What happens after the 30 days?</span>
-            <span class="chev" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-a"><p>You&rsquo;ll go through your results with your coach and choose the
-            membership that suits you, with your next 12-week block planned the same way.</p></div>
-        </div>
-        <div class="faq-item">
-          <button type="button">
-            <span>How much is the Kickstart?</span>
-            <span class="chev" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-a"><p>It&rsquo;s {kickstartPriceLine()}, for the whole month, with everything
-            included, no joining fee and no long contract at the end of it.</p></div>
-        </div>
-        <div class="faq-item">
-          <button type="button">
-            <span>Does registering commit me to anything?</span>
-            <span class="chev" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-a"><p>No. Registering saves your place, and one of the team will give you
-            a ring to chat about your goals and get your first session booked in.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- ===== FAQ (data/faq.ts, also on /faq/; 18 Dec 2026) ===== -->
+  <FaqSection place="kickstart" kicker="Before you ask" title="Fair questions" />
 
   <!-- ===== motion kit 6 + register form ===== -->
   <section class="section on-dark" id="register">

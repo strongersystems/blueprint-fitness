@@ -19,6 +19,7 @@ const paths = [
   '/',
   '/kickstart/',
   '/locations/',
+  '/faq/',
   '/contact/',
   '/privacy/',
   '/memberships/',

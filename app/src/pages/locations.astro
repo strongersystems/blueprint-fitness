@@ -1,4 +1,5 @@
 ---
+import FaqSection from '../components/FaqSection.astro';
 import Base from "../layouts/Base.astro";
 import Schema from "../components/Schema.astro";
 import { url } from "../lib/url";
@@ -133,12 +134,14 @@ const sw = byslug["south-woodford"], ls = byslug["leytonstone"], hk = byslug["ha
     <div class="container grid">
       <div class="cell"><span class="n" data-count="200" data-suffix="+">200+</span><span class="l">five-star reviews</span></div>
       <div class="cell"><span class="n" data-count="100" data-suffix="+">100+</span><span class="l">sessions a week</span></div>
-      <div class="cell"><span class="n" data-count="5">5</span><span class="l">max per coach</span></div>
+      <div class="cell"><span class="n">5&ndash;6</span><span class="l">max per coach</span></div>
       <div class="cell"><span class="n" data-count="7">7</span><span class="l">days a week</span></div>
     </div>
   </div>
 
   <!-- CTA -->
+  <FaqSection place="locations" title="Questions about our studios" />
+
   <section class="section on-dark section-tight">
     <div class="container" style="text-align:center;max-width:44rem">
       <h2 class="h-1">One plan at <span class="draft-u">all three studios</span></h2>

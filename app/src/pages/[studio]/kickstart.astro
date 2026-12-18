@@ -1,4 +1,5 @@
 ---
+import FaqSection from '../../components/FaqSection.astro';
 import GettingHere from '../../components/GettingHere.astro';
 import Base from '../../layouts/Base.astro';
 import Schema from "../../components/Schema.astro";
@@ -96,6 +97,8 @@ const others = ['no', 'one', 'two', 'three', 'four', 'five', 'six'][studio.perCo
   <VideoTestimonials
     eyebrow="Member stories"
     heading='They started exactly <span class="draft-u">where you are</span>' />
+
+  <FaqSection place="studio" studio={studio} />
 
   <section class="section on-dark" id="register">
     <div class="container grid-2" style="align-items:start">

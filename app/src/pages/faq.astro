@@ -1,0 +1,117 @@
+---
+/**
+ * /faq/: every question, in groups, to the standard of etc's theetc.fit/faq
+ * (Matt, 18 Dec 2026): a search box, a group heading that is itself a question,
+ * one anchor per question, the studios as structured data and one FAQPage
+ * covering every question on the page. The words live in data/faq.ts, which
+ * also feeds the FAQ sections on other pages and /llms.txt.
+ */
+import Base from '../layouts/Base.astro';
+import Schema from '../components/Schema.astro';
+import Faq from '../components/Faq.astro';
+import { groups } from '../data/faq';
+import { answerText } from '../data/faq-lib';
+import { studios } from '../data/studios';
+import { url } from '../lib/url';
+
+const all = groups.flatMap((g) => g.items);
+const wa = studios[0].whatsapp;
+const json = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': 'https://blueprintfitnessldn.com/faq/#faq',
+  mainEntity: all.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: answerText(i) } })),
+});
+---
+<Base
+  title="Questions about Blueprint Fitness | South Woodford, Leytonstone and Hackney"
+  description="Answers about Blueprint Fitness, small group personal training in South Woodford, Leytonstone and Hackney: where we are, getting here, sessions, beginners, injuries, the 30-Day Kickstart, memberships and prices."
+  current="FAQ"
+  trackAll>
+  <Schema slot="head" organization studios crumbs={[{ name: 'Questions', path: '/faq/' }]} />
+  <script slot="head" type="application/ld+json" is:inline set:html={json} />
+
+  <section class="section on-dark section-tight">
+    <div class="container" style="max-width:52rem">
+      <p class="dim sec-head" style="margin-bottom:1rem">Questions</p>
+      <h1 class="h-display">Questions about Blueprint in <span class="draft-u">South Woodford, Leytonstone and Hackney</span></h1>
+      <div class="fq-find">
+        <label class="visually-hidden" for="fq-search">Search the questions</label>
+        <input id="fq-search" type="search" placeholder="Search, e.g. prices, injury, Woodford" autocomplete="off" />
+        <p class="fq-none" hidden>Nothing on that yet. <a href={`https://wa.me/${wa}`} rel="noopener">Ask us on WhatsApp</a>.</p>
+      </div>
+      <nav class="fq-toc" aria-label="Topics">
+        {groups.map((g) => <a href={`#${g.id}`}>{g.h}</a>)}
+      </nav>
+    </div>
+  </section>
+
+  <section class="section fq-body">
+    <div class="container" style="max-width:52rem">
+      {groups.map((g) => (
+        <section class="fq-group" id={g.id} aria-labelledby={`${g.id}-h`}>
+          <h2 class="h-2" id={`${g.id}-h`}>{g.h}</h2>
+          <Faq items={g.items} schema={false} />
+        </section>
+      ))}
+    </div>
+  </section>
+
+  <section class="section on-dark">
+    <div class="container" style="text-align:center;max-width:42rem">
+      <h2 class="h-1">Anything we <span class="draft-u">haven’t answered?</span></h2>
+      <p class="lede" style="margin-inline:auto">Message the studio, or start with a free call with a coach.</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn-primary" data-start href={url('kickstart/')}>Start your 30-Day Kickstart</a>
+        <a class="btn btn-ghost" href={url('contact/')}>Contact a studio</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style is:global>
+  .fq-find { margin-top: 1.6rem; max-width: 34rem; }
+  .fq-find input { width: 100%; font: inherit; font-size: 1.05rem; padding: .9rem 1.1rem; border-radius: 10px;
+    border: 1px solid rgba(234,241,251,.35); background: rgba(255,255,255,.06); color: #fff; }
+  .fq-find input::placeholder { color: rgba(234,241,251,.6); }
+  .fq-find input:focus { outline: 2px solid #5EA2FF; outline-offset: 2px; }
+  .fq-none { margin: .8rem 0 0; color: #EAF1FB; }
+  .fq-none a { color: #5EA2FF; }
+  .fq-toc { display: flex; flex-wrap: wrap; gap: .5rem .6rem; margin-top: 1.4rem; }
+  .fq-toc a { font-size: .9rem; font-weight: 600; color: #EAF1FB; text-decoration: none; padding: .45rem .8rem;
+    border-radius: 999px; border: 1px solid rgba(234,241,251,.25); }
+  .fq-toc a:hover { border-color: #5EA2FF; color: #fff; }
+  .fq-group { scroll-margin-top: 5.5rem; }
+  .fq-group + .fq-group { margin-top: 3rem; }
+  .fq-group > h2 { margin: 0 0 1rem; }
+  .faq-item { scroll-margin-top: 5.5rem; }
+  .faq-item[hidden], .fq-group[hidden] { display: none; }
+  .faq-h { margin: 0; font: inherit; }
+  .faq-a-in > p:last-child, .faq-a-in > ul:last-child { padding-bottom: 1.2rem; }
+  .faq-a-in ul { color: var(--grey); margin: 0 0 1rem 1.1rem; padding: 0 .2rem; max-width: 46rem; }
+  .faq-a-in a { color: var(--blue); font-weight: 600; }
+  .faq-a-in blockquote { margin: 0 0 1.2rem; padding: 0 0 0 1rem; border-left: 3px solid var(--blue); color: var(--grey); font-style: italic; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+
+<script is:inline>
+  /* Search: hide the questions that don't match, and groups left empty. Open a
+     question named in the address (/faq/#id), so links from texts land on it. */
+  (function () {
+    var box = document.getElementById('fq-search'), none = document.querySelector('.fq-none');
+    var items = [].slice.call(document.querySelectorAll('.fq-body .faq-item'));
+    var groups = [].slice.call(document.querySelectorAll('.fq-group'));
+    function open(it) { var b = it.querySelector('button'); if (b && !it.classList.contains('open')) b.click(); }
+    if (box) box.addEventListener('input', function () {
+      var t = box.value.trim().toLowerCase(), shown = 0;
+      items.forEach(function (it) { var hit = !t || it.getAttribute('data-faq-text').indexOf(t) !== -1; it.hidden = !hit; if (hit) shown++; });
+      groups.forEach(function (g) { g.hidden = !g.querySelector('.faq-item:not([hidden])'); });
+      if (none) none.hidden = shown > 0;
+    });
+    function fromHash() {
+      var id = decodeURIComponent(location.hash.slice(1)); if (!id) return;
+      var it = document.getElementById(id); if (it && it.classList.contains('faq-item')) { setTimeout(function () { open(it); it.scrollIntoView({ block: 'start' }); }, 60); }
+    }
+    window.addEventListener('hashchange', fromHash); window.addEventListener('load', fromHash);
+  })();
+</script>

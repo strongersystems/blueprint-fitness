@@ -1,4 +1,5 @@
 ---
+import FaqSection from '../components/FaqSection.astro';
 import Base from "../layouts/Base.astro";
 import Schema from "../components/Schema.astro";
 import { url } from "../lib/url";
@@ -79,7 +80,7 @@ const sw = byslug["south-woodford"], ls = byslug["leytonstone"], hk = byslug["ha
     <div class="container grid">
       <div class="cell"><span class="n" data-count="200" data-suffix="+">200+</span><span class="l">five-star reviews</span></div>
       <div class="cell"><span class="n" data-count="100" data-suffix="+">100+</span><span class="l">sessions a week</span></div>
-      <div class="cell"><span class="n" data-count="5">5</span><span class="l">max per coach</span></div>
+      <div class="cell"><span class="n">5&ndash;6</span><span class="l">max per coach</span></div>
       <div class="cell"><span class="n" data-count="3">3</span><span class="l">London studios</span></div>
     </div>
   </div>
@@ -297,6 +298,8 @@ const sw = byslug["south-woodford"], ls = byslug["leytonstone"], hk = byslug["ha
   </section>
 
   <!-- ===== the closer ===== -->
+  <FaqSection place="home" />
+
   <section class="closer">
     <div class="closer-media" aria-hidden="true">
       <video autoplay muted loop playsinline preload="metadata" width="1280" height="720"

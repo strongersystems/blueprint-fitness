@@ -1,0 +1,50 @@
+---
+/**
+ * A list of questions from data/faq.ts, with the FAQPage structured data for
+ * exactly those questions (so the markup never claims a question the page
+ * does not show).
+ *
+ * Same markup as the site's existing accordion (.faq / .faq-item / .faq-a, opened
+ * by public/js/main.js), so it looks and behaves like every other FAQ here. The
+ * answers are in the HTML whether or not they are open, so search engines and
+ * AI crawlers read them in full. Each question has its own anchor
+ * (/faq/#<id>), which opens it.
+ *
+ *   <Faq items={faqFor('home')} />
+ *   <Faq items={faqFor('studio', studio)} studio={studio} />
+ */
+import type { Studio } from '../data/studios';
+import { type FaqItem, answerHtml, answerText } from '../data/faq-lib';
+
+interface Props {
+  items: FaqItem[];
+  studio?: Studio;
+  /** emit FAQPage JSON-LD for these questions (one FAQPage per page: off when a page shows two lists) */
+  schema?: boolean;
+  /** heading level for each question */
+  level?: 'h3' | 'h4';
+}
+const { items, studio, schema = true, level = 'h3' } = Astro.props;
+const Q = level;
+const json = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: items.map((i) => ({
+    '@type': 'Question',
+    name: i.q,
+    acceptedAnswer: { '@type': 'Answer', text: answerText(i, studio) },
+  })),
+});
+---
+<div class="faq faq-list">
+  {items.map((i) => (
+    <div class="faq-item" id={i.id} data-faq-text={`${i.q} ${answerText(i, studio)}`.toLowerCase()}>
+      <Q class="faq-h"><button type="button">
+        <span>{i.q}</span>
+        <span class="chev" aria-hidden="true">+</span>
+      </button></Q>
+      <div class="faq-a"><div class="faq-a-in" set:html={answerHtml(i, studio)} /></div>
+    </div>
+  ))}
+</div>
+{schema && items.length > 0 && <script type="application/ld+json" is:inline set:html={json} />}

@@ -55,7 +55,8 @@ export const STUDIOS = {
     /* founders' rates (Nick, Oct 2026); £279/£239/£199 after the offer. Keep in
        step with app/src/data/studios.ts */
     prices: { sgpt12: '£237', sgpt8: '£203', sgpt4: '£169' },
-    pricingNote: 'These are our founders’ prices, for as long as the founders offer runs.',
+    pricingNote: 'These are our founder rates, 15% off our standard prices, for as long as the founders offer runs.',
+    wasPrices: { sgpt12: '£279', sgpt8: '£239', sgpt4: '£199' },
     /* SGPT only — Hackney runs no TEAM classes */
     teamSessions: false,
     /* founders offer — £169 when it ends; keep in step with app/src/data/studios.ts */

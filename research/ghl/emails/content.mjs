@@ -25,6 +25,10 @@ import { email, p, h, list, cta, ctaGhost, panel, stats, rule, links, SITE } fro
 /* The coach ratio is per studio (render.mjs STUDIOS perCoach): six at South Woodford, five at Leytonstone and Hackney. */
 const FIRST = '{{contact.first_name}}';
 
+/* Hackney's founder rates show the standard price struck through, as on the studio's founder-rate card
+   (Stu, 22 Dec 2026): "<s>£279</s> £237 a month". Studios without founder rates show the price alone. */
+const was = (s, k) => (s.wasPrices?.[k] ? `<s style="color:#8A94A6">${s.wasPrices[k]}</s> ` : '');
+
 /** Folders the templates are filed under, in order. */
 export const FOLDERS = [
   '01 Lead nurture — 30 Day Kickstart',
@@ -349,9 +353,9 @@ export function build(s) {
       p(`You are most of the way through, so here is what comes next — no surprises at the till.`),
       p(`Memberships are simply a question of how many coached sessions a month suit your life. Same coaching, same small groups, same plan.`),
       list([
-        `<strong>SGPT 12</strong> — ${s.prices.sgpt12} a month. Three a week, and what most members settle on.`,
-        `<strong>SGPT 8</strong> — ${s.prices.sgpt8} a month. Two a week with room for a third.`,
-        `<strong>SGPT 4</strong> — ${s.prices.sgpt4} a month. One a week, steady and sustainable.`,
+        `<strong>SGPT 12</strong> — ${was(s, 'sgpt12')}${s.prices.sgpt12} a month. Three a week, and what most members settle on.`,
+        `<strong>SGPT 8</strong> — ${was(s, 'sgpt8')}${s.prices.sgpt8} a month. Two a week with room for a third.`,
+        `<strong>SGPT 4</strong> — ${was(s, 'sgpt4')}${s.prices.sgpt4} a month. One a week, steady and sustainable.`,
       ]),
       ...(s.pricingNote ? [p(s.pricingNote)] : []),
       p(`All of them include ${s.teamSessions ? 'unlimited TEAM sessions, ' : ''}your monthly check-in on request, progress reviews, InBody tracking, the nutrition resource centre and the BF workout tracking app.`),

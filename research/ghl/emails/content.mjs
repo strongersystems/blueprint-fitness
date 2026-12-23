@@ -24,6 +24,8 @@ import { email, p, h, list, cta, ctaGhost, panel, picture, stats, rule, links, S
    Leytonstone lead. */
 /* The coach ratio is per studio (render.mjs STUDIOS perCoach): six at South Woodford, five at Leytonstone and Hackney. */
 const FIRST = '{{contact.first_name}}';
+/** Everyone else in a full group: five at South Woodford (six to a coach), four at Leytonstone and Hackney. */
+const OTHERS = (s) => ['one', 'two', 'three', 'four', 'five', 'six'][s.perCoach - 2];
 
 /* Hackney's founder rates show the standard price struck through, as on the studio's founder-rate card
    (Stu, 22 Dec 2026): "<s>£279</s> £237 a month". Studios without founder rates show the price alone. */
@@ -86,7 +88,7 @@ export function build(s) {
     [
       p(`&ldquo;I have no motivation to go to the gym.&rdquo; We hear it constantly — usually from people who have just got in touch with us.`),
       p(`Here is the thing: a gym floor is not a motivating place. Everyone looks like they know what they are doing. Nobody tells you where to start. You do three exercises you half-remember and leave.`),
-      p(`Motivation is not what gets people through the door on a wet Tuesday in February. A time in the diary, a coach expecting you, and four other people who noticed you were not there last week — that is what does it.`),
+      p(`Motivation is not what gets people through the door on a wet Tuesday in February. A time in the diary, a coach expecting you, and ${OTHERS(s)} other people who noticed you were not there last week — that is what does it.`),
       panel(`That is the whole design. You book a session, someone has already written it, and a coach runs you through it. You do not have to decide anything.`),
       h('What that looks like'),
       list([
@@ -224,7 +226,7 @@ export function build(s) {
         `<strong>Practical nutrition guidance</strong> — no meal plans to buy`,
         `<strong>No joining fee and no contract</strong>`,
       ]),
-      p(`Booked as one-to-one personal training, a month like that costs several hundred pounds. It is ${s.kickstartPrice} because you share your coach with four other people.`),
+      p(`Booked as one-to-one personal training, a month like that costs several hundred pounds. It is ${s.kickstartPrice} because you share your coach with ${OTHERS(s)} other people.`),
       cta(L.signup, `Start your 30 days at ${s.name}`),
       ctaGhost(L.memberships, 'See what happens after the 30 days'),
     ]);

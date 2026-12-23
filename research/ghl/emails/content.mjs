@@ -17,7 +17,7 @@
  *
  * Merge fields are GoHighLevel's and pass straight through.
  */
-import { email, p, h, list, cta, ctaGhost, panel, stats, rule, links, SITE } from './render.mjs';
+import { email, p, h, list, cta, ctaGhost, panel, picture, stats, rule, links, SITE } from './render.mjs';
 
 /* No module-level Kickstart price: it differs per studio (render.mjs STUDIOS).
    One shared £169 here sent the wrong figure to every South Woodford and
@@ -335,7 +335,7 @@ export function build(s) {
       p(`Same coaches, same small groups, same plan carrying on from where you got to. What changes is that you stop thinking about it as a trial and start thinking about it as the thing you do on Mondays, Wednesdays and Fridays.`),
       h('What members get on top'),
       list([
-        ...(s.teamSessions ? [`<strong>Unlimited classes</strong> alongside your coached sessions`] : []),
+        ...(s.memberTeam ? [`<strong>Unlimited classes</strong> alongside your coached sessions`] : []),
         `<strong>A monthly check-in</strong> with your coach, whenever you want one`,
         `<strong>InBody tracking</strong>, so progress stays measured`,
         `<strong>The nutrition resources</strong> and our clinics and workshops`,
@@ -358,10 +358,11 @@ export function build(s) {
         `<strong>SGPT 4</strong> — ${was(s, 'sgpt4')}${s.prices.sgpt4} a month. One a week, steady and sustainable.`,
       ]),
       ...(s.pricingNote ? [p(s.pricingNote)] : []),
-      p(`All of them include ${s.teamSessions ? 'unlimited TEAM sessions, ' : ''}your monthly check-in on request, progress reviews, InBody tracking, the nutrition resource centre and the BF workout tracking app.`),
+      ...(s.priceImage ? [picture(`${SITE}/${s.priceImage}`, `${s.name} memberships: SGPT 12 ${s.prices.sgpt12}, SGPT 8 ${s.prices.sgpt8}, SGPT 4 ${s.prices.sgpt4} a month`, L.memberships)] : []),
+      p(`All of them include ${s.memberTeam ? 'unlimited TEAM sessions, ' : ''}your monthly check-in on request, progress reviews, InBody tracking, the nutrition resource centre and the BF workout tracking app.`),
       cta(L.memberships, 'Compare the memberships'),
       rule(),
-      p(`There is a 10% discount for couples in the same household, NHS and services. Ask your coach, or just reply to this.`),
+      p(s.discountNote || `There is a 10% discount for couples in the same household, NHS and services. Ask your coach, or just reply to this.`),
     ], team);
 
   add(F2, 'join-08', 'Joined 08 — Thank you',

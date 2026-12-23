@@ -228,7 +228,9 @@ export const studios: Studio[] = [
     /* SGPT only — no TEAM classes at Hackney, so no classes line */
     classesLine: null,
     teamSessions: false,
-    pricingNote: 'Founders’ prices, while the founders offer runs.',
+    /* Paul's founder-rate card (Drive, 22 Dec 2026): 15% off £279 / £239 / £199. Nick to a member, 19 Dec: the
+       couples/NHS/services 10% is on the standard prices, not on top of founder rates. */
+    pricingNote: 'Founder rates: 15% off our standard prices of £279, £239 and £199, while the founders offer runs. The 10% couples, NHS and services discount comes off the standard prices, not on top of founder rates.',
     reassure: { emphasis: 'okay', tail: 'and we can help you from here!' },
     /* Founders' rates, per Nick (Oct 2026). The standard rates after the offer
        were £279 / £239 / £199. Change here AND in research/ghl/emails/render.mjs,

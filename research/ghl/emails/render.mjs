@@ -27,8 +27,10 @@ export const STUDIOS = {
     address: '4 Raven Road, South Woodford, London', postcode: 'E18 1HB',
     hours: 'Sessions Mon–Fri 6am–8pm · Sat & Sun 8–10am', /* from the timetable, 18 Dec 2026 (hours-from-timetable.mjs) */ signup: 'signup-southwoodford',
     prices: { sgpt12: '£239', sgpt8: '£219', sgpt4: '£189' },
+    priceImage: 'img/prices/south-woodford-memberships.jpg',   /* Paul's price list (Drive, Sept 2026) */
     pricingNote: null,
     teamSessions: true,
+    memberTeam: true,
     kickstartPrice: '£149',
     teamup: 'https://goteamup.com/p/3662065-blueprint-fitness-south-w/memberships/',
   },
@@ -38,8 +40,10 @@ export const STUDIOS = {
     address: 'Unit 3, Hitchcock Business Centre, Leytonstone', postcode: 'E11 4RE',
     hours: 'Sessions Mon–Fri 6am–8pm · Sat 7–10am · No Sunday sessions', signup: 'signup-leytonstone',
     prices: { sgpt12: '£239', sgpt8: '£219', sgpt4: '£189' },
+    priceImage: 'img/prices/leytonstone-memberships.jpg',   /* Paul's price list (Drive, Sept 2026) */
     pricingNote: null,
     teamSessions: true,
+    memberTeam: true,
     kickstartPrice: '£149',
     teamup: 'https://goteamup.com/p/9748082-blueprint-fitness-leytons/memberships/',
   },
@@ -55,10 +59,16 @@ export const STUDIOS = {
     /* founders' rates (Nick, Oct 2026); £279/£239/£199 after the offer. Keep in
        step with app/src/data/studios.ts */
     prices: { sgpt12: '£237', sgpt8: '£203', sgpt4: '£169' },
+    priceImage: 'img/prices/hackney-founder-memberships.jpg',   /* Paul's founder-rate card (Drive, 22 Dec 2026) */
+    /* Nick to a Hackney member, 19 Dec 2026: the couples/NHS discount is on the standard prices, not on top of founder rates. */
+    discountNote: 'Our 10% discount for couples in the same household, NHS and services is taken off our standard prices, so it does not go on top of founder rates. Ask your coach, or just reply to this.',
     pricingNote: 'These are our founder rates, 15% off our standard prices, for as long as the founders offer runs.',
     wasPrices: { sgpt12: '£279', sgpt8: '£239', sgpt4: '£199' },
     /* SGPT only — Hackney runs no TEAM classes */
     teamSessions: false,
+    /* Members do get unlimited TEAM sessions at Hackney: both of Paul's Hackney price lists (Dec 2026) say so,
+       and the timetable has Metcon and Sweat. teamSessions stays false for what the Kickstart itself includes. */
+    memberTeam: true,
     /* founders offer — £169 when it ends; keep in step with app/src/data/studios.ts */
     kickstartPrice: '£129',
     teamup: null,
@@ -111,6 +121,12 @@ export const ctaGhost = (href, label) =>
      <tr><td align="center" style="border:1.5px solid ${BLUE};border-radius:9px">
        <a href="${href}" style="display:block;padding:13px 24px;font-family:${FONT};font-size:15px;font-weight:700;color:${BLUE};text-decoration:none">${esc(label)}</a>
      </td></tr>
+   </table>`;
+
+/** A full-width picture, linked: the studio's price list (Paul and Stu's cards, Dec 2026). */
+export const picture = (src, alt, href) =>
+  `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:4px 0 20px">
+     <tr><td align="center">${href ? `<a href="${href}">` : ''}<img src="${src}" width="520" alt="${esc(alt)}" style="display:block;width:100%;max-width:520px;height:auto;border:0;border-radius:10px">${href ? '</a>' : ''}</td></tr>
    </table>`;
 
 /** A pulled-out point, in the mist panel with the blue rule. */

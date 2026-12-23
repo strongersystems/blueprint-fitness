@@ -114,6 +114,12 @@
    "text": "Prices depend on the studio",
    "file": "locations",
    "reason": "The FAQ (faq.ts, 18 Dec 2026) answers 'How much…?' with the same prices the Kickstart and membership pages already show, from studios.ts and memberships.ts, as theetc.fit/faq does; AI assistants and search answer price questions from it. Never on the ad landing pages (their answer says the price is covered on the call). For Matt to confirm, as above."
+  },
+  {
+   "rule": "price",
+   "text": "Founder rates: 15% off our standard prices",
+   "file": "memberships",
+   "reason": "Hackney's founder-rate note, worded from the studio's founder-rate card (22 Dec 2026: 15% off £279/£239/£199), at Matt's request to make the price lists accurate (23 Dec 2026). Membership page only, where prices are already shown."
   }
  ]
 }

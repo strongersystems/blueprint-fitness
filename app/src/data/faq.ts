@@ -36,7 +36,6 @@ const ghLine = (s: Studio) => list((GH[s.slug] || []).map((r) => `${r.place} (${
 const studioPage = (s: Studio) => link(`/${s.slug}/kickstart/`, `Blueprint ${s.name}`);
 const ratioAll = `never more than ${SW.perCoachWord} people per coach at South Woodford, and never more than ${LS.perCoachWord} at Leytonstone and Hackney`;
 const ratio = (s?: Studio) => (s ? `never more than ${s.perCoachWord} people per coach` : ratioAll);
-const teamStudios = studios.filter((s) => s.teamSessions);
 /** When sessions run, read from the studio's own timetable (first to last start time), so it can't drift from the grid. */
 const DAY: Record<string, string> = { Sat: 'Saturday', Sun: 'Sunday' };
 const span = (rows: { time: string; days: Record<string, string[]> }[], day?: string) => {
@@ -86,7 +85,7 @@ export const groups: FaqGroup[] = [
       { id: 'gym-near-hackney-central', q: 'Is there small group personal training near Hackney Central or Homerton?', studios: ['hackney'],
         a: `<p>Yes, Blueprint Hackney, in a railway arch on Morning Lane. It’s a seven-minute walk from Hackney Central, and twelve from Homerton or Hackney Downs.</p>` },
       { id: 'which-studio', q: 'Which Blueprint studio should I choose?', on: ['locations'],
-        a: `<p>Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Unlimited conditioning classes (TEAM sessions) are included at South Woodford and Leytonstone. Each studio’s timetable shows what runs when.</p>` },
+        a: `<p>Whichever is easiest to get to from home or work, because the easier it is to get there, the more you’ll come. The coaching is the same at all three. Every membership includes unlimited conditioning classes (TEAM sessions) at all three. Each studio’s timetable shows what runs when.</p>` },
       { id: 'opening-times', q: 'What are Blueprint’s opening times?', on: ['locations', 'studio'],
         a: (s) => (s
           ? `<p>At ${s.name}, ${when(s)}. The ${link(`/${s.slug}/timetable/`, `${s.name} timetable`)} shows every session.</p>`
@@ -164,10 +163,8 @@ export const groups: FaqGroup[] = [
         a: `<p>Strength training is at the heart of what we do, with conditioning and mobility alongside it. Your coach runs the session, demonstrates each exercise, and adjusts it to your level, and every session is part of a plan that builds week by week, so you actually get somewhere.</p>` },
       { id: 'classes', q: 'Are there classes as well as personal training sessions?', on: ['studio'],
         a: (s) => (s
-          ? (s.teamSessions
-            ? `<p>Yes. At ${s.name}, members also get unlimited conditioning classes (we call them TEAM sessions) on top of their personal training sessions. ${link(`/${s.slug}/timetable/`, 'See the timetable')}.</p>`
-            : `<p>At ${s.name}, your membership is built around small group personal training sessions. Unlimited TEAM classes are included at South Woodford and Leytonstone. ${link(`/${s.slug}/timetable/`, 'See the timetable')}.</p>`)
-          : `<p>At ${list(teamStudios.map((x) => x.name))}, members also get unlimited conditioning classes (TEAM sessions) on top of their personal training sessions.</p>`) },
+          ? `<p>Yes. At ${s.name}, members also get unlimited conditioning classes (we call them TEAM sessions) on top of their personal training sessions. ${link(`/${s.slug}/timetable/`, 'See the timetable')}.</p>`
+          : `<p>Yes. At all three studios, members also get unlimited conditioning classes (TEAM sessions) on top of their personal training sessions.</p>`) },
       { id: 'own-plan', q: 'Will I get my own plan?',
         a: `<p>Yes. Before your first session you sit down with your coach, look at where you are now, your training history and any injuries, and your plan is built around that. It changes as you get stronger.</p>` },
       { id: 'how-do-i-book', q: 'How do I book my sessions?',
@@ -212,11 +209,11 @@ export const groups: FaqGroup[] = [
           ? `<p>At ${s.name}: ${prices(s)}.${s.pricingNote ? ` ${s.pricingNote}` : ''} ${link(`/memberships/${s.slug}/`, 'Everything a membership includes')}.</p>`
           : `<p>Prices depend on the studio. ${studios.map((x) => `${x.name}: ${prices(x)}`).join('. ')}. ${link('/memberships/', 'Memberships at each studio')}.</p>`) },
       { id: 'membership-includes', q: 'What does a membership include?', on: ['memberships'],
-        a: (s) => `<p>Your personal training sessions each month (12, 8 or 4)${!s || s.teamSessions ? `, unlimited TEAM classes${s ? '' : ' at South Woodford and Leytonstone'}` : ''}, a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.</p>` },
+        a: (s) => `<p>Your personal training sessions each month (12, 8 or 4), unlimited TEAM classes, a monthly check-in when you want one, progress reviews and goal-setting, the nutrition resource centre, the Blueprint workout tracking app, InBody scans to track your results, and invitations to our workshops, events and socials.</p>` },
       { id: 'contract', q: 'Is there a contract?', on: ['memberships'],
         a: `<p>Not on the Kickstart. Memberships after it have a minimum three-month commitment, then roll monthly, with 30 days’ notice to cancel. ${link('/members/terms/', 'Membership terms')}.</p>` },
       { id: 'discounts', q: 'Do you have any discounts?', on: ['memberships'],
-        a: `<p>Yes: ${terms[0].replace(/^10% off/, '10% off').replace('(same household)', 'in the same household')}.</p>` },
+        a: (s) => `<p>Yes: ${terms[0].replace('(same household)', 'in the same household')}.${!s ? ' At Hackney it comes off the standard prices, so it doesn’t go on top of the founder rates.' : s.slug === 'hackney' ? ' It comes off the standard prices, so it doesn’t go on top of our founder rates.' : ''}</p>` },
       { id: 'cancel-membership', q: 'How do I cancel or pause my membership?',
         a: `<p>Memberships need 30 days’ notice to cancel, after the first three months. ${link('/members/cancel/', 'How to cancel or change your membership')}, or speak to your coach.</p>` },
     ],

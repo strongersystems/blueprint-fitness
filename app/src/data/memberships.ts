@@ -54,8 +54,9 @@ export const priceOf = (studio: Studio, t: Tier) => studio.memberships[t.key];
 /** The cheapest price at a studio, for "from £x" on the overview. */
 export const fromPrice = (studio: Studio) => studio.memberships.sgpt4;
 
-/** What a membership includes at one studio. Hackney runs no TEAM classes. */
-export const includedAt = (studio: Studio) => included.filter((i) => i !== TEAM || studio.teamSessions);
+/** What a membership includes at one studio. The same at all three: Paul's price lists (Dec 2026) give every
+    studio, Hackney included, unlimited TEAM sessions (it was wrongly left off Hackney's). */
+export const includedAt = (_studio: Studio) => included;
 
 /** What is included at EVERY studio — for pages that are not about one studio. */
-export const includedEverywhere = included.filter((i) => i !== TEAM);
+export const includedEverywhere = included;

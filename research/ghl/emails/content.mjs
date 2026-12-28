@@ -248,23 +248,36 @@ export function build(s) {
   /* ====================== 02 · JOINED — YOUR FIRST 30 DAYS ================ */
   const F2 = FOLDERS[1];
 
+  /* The welcome email carries what the 2024 welcome booklet (Leytonstone's PDF) said that is still true:
+     TeamUp, the 9-hour rule and the waitlist, nutrition, the people. The booklet itself came off (Matt,
+     28 Dec 2026): it said six per coach at Leytonstone, a fixed A/B/C week and an old email address. */
   add(F2, 'join-01', 'Joined 01 — Welcome and getting started',
     `Welcome to Blueprint ${s.name} — your first steps`,
-    'Three things to get sorted before session one.',
+    'Everything you need for your first 30 days, in one email.',
     'You’re in', `Welcome, ${FIRST}.`,
     [
-      p(`Lovely to have you. Over the next thirty days you will train properly, meet a few people, and find out what you are actually capable of. Here is what happens first.`),
-      h('1. Your intro call'),
-      p(`A coach will ring you to book your first session and get to know you. If you would rather sort it now, message us and we will get it in the diary.`),
+      p(`Lovely to have you. Everybody at Blueprint started exactly where you are now, with the same 30 days, so the people you train with know how the first week feels. All we ask is that you turn up, train as well as you can on the day, and enjoy it.`),
+      h('Your intro session comes first'),
+      p(`A coach will ring you to book it. It is a proper welcome, an InBody scan and a chat about your goals. Have a think beforehand about what you want to change and why it matters to you, because the clearer your why, the better we can plan around it.`),
       ctaGhost(wa(`Hi Blueprint Fitness ${s.name} — I've joined the 30 Day Kickstart and would like to book my intro.`), 'Book your intro on WhatsApp'),
-      h('2. Your InBody scan'),
-      p(`We take a baseline — muscle mass, body fat, BMR — so that in thirty days we are comparing numbers rather than impressions. It takes a couple of minutes.`),
-      h('3. Booking your sessions'),
-      p(`Sessions are booked through TeamUp. Have a quick read of how booking and cancelling work, so you never lose a session to the cut-off.`),
-      cta(L.bookings, 'How booking works'),
-      rule(),
-      p(`Anything at all — injuries, nerves, a week away — just tell us. It is much easier to plan around something we know about.`),
+      h('How your sessions work'),
+      p(`Your 12 coached sessions are small group personal training, with never more than ${s.perCoachWord} people per coach, so your coach can watch how you move and adjust things for you. Strength training is at the heart of them, with a big focus on technique, and everything is set to your level.`),
+      ...(s.teamSessions ? [p(`On top of those you can join our TEAM classes. They are bigger groups of up to 15, focused on conditioning, and suitable for every member. The best way to find out which you like is to try them.`)] : []),
       cta(L.timetable, 'See the timetable'),
+      h('Booking is on TeamUp'),
+      p(`Download the TeamUp app and log in with the details we send you, and you will see every session. You can book up to 10 days ahead. We will help you set it up at your intro if you get stuck.`),
+      list([
+        `<strong>Cancel at least 9 hours before</strong> a session. Any later and it counts as a late cancellation, and you lose that session.`,
+        `<strong>Full sessions have a waitlist.</strong> If a space comes up, the next person gets a message and has 2 hours to take it, so cancelling early gives someone else the spot.`,
+      ]),
+      ctaGhost(L.bookings, 'How booking and cancelling work'),
+      h('Food, without fad diets'),
+      p(`No fad diets and nothing to buy. In the members area there is a 22-part nutrition video series, and you can ask for a consultation with a coach whenever you want it applied to you. Your InBody scan gives us the starting numbers.`),
+      ctaGhost(L.members, 'Open the members area'),
+      h('The people you will train with'),
+      p(`Socials, events, workshops and the odd race all go in the diary through the year, and you are invited to all of it. Look after each other on the gym floor, cheer each other on, and you will know everyone’s name inside a week.`),
+      rule(),
+      p(`Anything at all, from injuries and nerves to a week away, just tell us. It is much easier to plan around something we know about.`),
     ], team);
 
   add(F2, 'join-02', 'Joined 02 — Nutrition',
